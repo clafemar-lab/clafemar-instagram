@@ -1,0 +1,158 @@
+[
+ {
+  "id": "ano-nuevo",
+  "categoria": "celebracion",
+  "mes": 1,
+  "dia": 1,
+  "titulo": "¡Feliz Año Nuevo!",
+  "mensaje": "Que este {anio} llegue con salud, tranquilidad y nuevos proyectos.",
+  "caption": "¡Feliz Año Nuevo! ✨\n\nGracias por confiar en nosotros. Te deseamos un {anio} lleno de salud, tranquilidad y nuevos proyectos para ti y tu familia.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #FelizAñoNuevo #RepúblicaDominicana"
+ },
+ {
+  "id": "santos-reyes",
+  "categoria": "religiosa",
+  "mes": 1,
+  "dia": 6,
+  "titulo": "Día de los Santos Reyes",
+  "mensaje": "Que la ilusión de este día llene de alegría a tu familia.",
+  "caption": "Feliz Día de los Santos Reyes.\n\nQue la ilusión y la alegría de este día se queden en tu hogar y en el corazón de los más pequeños.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDeReyes #RepúblicaDominicana"
+ },
+ {
+  "id": "altagracia",
+  "categoria": "religiosa",
+  "mes": 1,
+  "dia": 21,
+  "titulo": "Día de Nuestra Señora de la Altagracia",
+  "mensaje": "Madre protectora del pueblo dominicano.",
+  "caption": "Hoy celebramos el Día de Nuestra Señora de la Altagracia 🙏\n\nUn día de fe y unión para miles de familias dominicanas. Que su protección acompañe siempre a tu hogar.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #Altagracia #RepúblicaDominicana"
+ },
+ {
+  "id": "duarte",
+  "categoria": "patria",
+  "mes": 1,
+  "dia": 26,
+  "desde": 1813,
+  "titulo": "años del natalicio de Juan Pablo Duarte",
+  "mensaje": "Padre de la Patria. Su ideal sigue guiándonos.",
+  "caption": "Hoy recordamos a Juan Pablo Duarte, Padre de la Patria, a {n} años de su natalicio 🇩🇴\n\nSu ideal de una nación libre e independiente sigue siendo ejemplo para todos los dominicanos.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDeDuarte #RepúblicaDominicana"
+ },
+ {
+  "id": "independencia",
+  "categoria": "patria",
+  "mes": 2,
+  "dia": 27,
+  "desde": 1844,
+  "titulo": "años de Independencia Nacional",
+  "mensaje": "Honramos a quienes soñaron y construyeron una patria libre.",
+  "caption": "Hoy celebramos {n} años de nuestra Independencia 🇩🇴\n\nHonramos a quienes soñaron y construyeron una patria libre. Que este día nos recuerde el orgullo de ser dominicanos.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDeLaIndependencia #RepúblicaDominicana"
+ },
+ {
+  "id": "viernes-santo",
+  "categoria": "religiosa",
+  "regla": "pascua-2",
+  "titulo": "Viernes Santo",
+  "mensaje": "Un día para la reflexión, el recogimiento y la familia.",
+  "caption": "Viernes Santo.\n\nUn día para la reflexión, el recogimiento y el encuentro en familia. Te deseamos una Semana Santa en paz.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #ViernesSanto #SemanaSanta"
+ },
+ {
+  "id": "dia-del-trabajo",
+  "categoria": "celebracion",
+  "mes": 5,
+  "dia": 1,
+  "titulo": "¡Feliz Día del Trabajo!",
+  "mensaje": "Gracias a quienes, con su esfuerzo, construyen nuestro país.",
+  "caption": "¡Feliz Día del Trabajo! ✨\n\nHoy reconocemos el esfuerzo de cada trabajador y trabajadora que, día a día, construye nuestro país. Gracias por tu dedicación.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDelTrabajo #RepúblicaDominicana"
+ },
+ {
+  "id": "corpus-christi",
+  "categoria": "religiosa",
+  "regla": "pascua+60",
+  "titulo": "Corpus Christi",
+  "mensaje": "Un día de fe y unión para las familias dominicanas.",
+  "caption": "Hoy celebramos Corpus Christi.\n\nQue este día de fe y unión llene de paz a tu familia.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #CorpusChristi #RepúblicaDominicana"
+ },
+ {
+  "id": "restauracion",
+  "categoria": "patria",
+  "mes": 8,
+  "dia": 16,
+  "desde": 1863,
+  "titulo": "años de la Restauración de la República",
+  "mensaje": "Honramos a quienes devolvieron la soberanía a nuestra nación.",
+  "caption": "{n} años de la Restauración de la República 🇩🇴\n\nHoy honramos la valentía de quienes lucharon por devolver la soberanía a nuestra nación. Su legado nos sigue inspirando.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDeLaRestauración #RepúblicaDominicana"
+ },
+ {
+  "id": "las-mercedes",
+  "categoria": "religiosa",
+  "mes": 9,
+  "dia": 24,
+  "titulo": "Día de Nuestra Señora de las Mercedes",
+  "mensaje": "Patrona de la República Dominicana.",
+  "caption": "Hoy celebramos el Día de Nuestra Señora de las Mercedes, patrona de la República Dominicana 🙏\n\nQue este día de fe traiga paz y bendición a tu hogar.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #LasMercedes #RepúblicaDominicana"
+ },
+ {
+  "id": "constitucion",
+  "categoria": "patria",
+  "mes": 11,
+  "dia": 6,
+  "desde": 1844,
+  "titulo": "años de nuestra Constitución",
+  "mensaje": "La base de nuestros derechos y deberes como dominicanos.",
+  "caption": "Hoy celebramos {n} años de nuestra primera Constitución, proclamada en San Cristóbal 🇩🇴\n\nLa base de nuestros derechos y deberes como dominicanos.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #DíaDeLaConstitución #RepúblicaDominicana"
+ },
+ {
+  "id": "navidad",
+  "categoria": "celebracion",
+  "mes": 12,
+  "dia": 25,
+  "titulo": "¡Feliz Navidad!",
+  "mensaje": "Que la paz y la alegría de estas fiestas llenen tu hogar.",
+  "caption": "¡Feliz Navidad! 🎄\n\nQue la paz, la alegría y la unión de estas fiestas llenen tu hogar. Gracias por permitirnos ser parte de tu tranquilidad.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #FelizNavidad #RepúblicaDominicana"
+ },
+ {
+  "id": "inmaculada-la-vega",
+  "ambito": "municipal",
+  "categoria": "religiosa",
+  "mes": 12,
+  "dia": 8,
+  "titulo": "Día de la Inmaculada Concepción",
+  "mensaje": "Patrona de nuestra Concepción de La Vega.",
+  "caption": "Hoy La Vega celebra a la Inmaculada Concepción, nuestra patrona 🙏\n\nQue este día de fe y tradición vegana traiga paz y bendición a tu hogar.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #LaVega #InmaculadaConcepción"
+ },
+ {
+  "id": "carnaval-vegano",
+  "ambito": "municipal",
+  "categoria": "celebracion",
+  "regla": "primer-domingo-febrero",
+  "nota": "Fecha fija acordada con Clafemar: primer domingo de febrero de cada año.",
+  "titulo": "¡Llegó el Carnaval Vegano!",
+  "mensaje": "Orgullo de nuestra tierra. Disfrútalo con alegría y en familia.",
+  "caption": "¡Llegó el Carnaval Vegano! 🎉\n\nOrgullo de nuestra tierra y de nuestra cultura. Disfrútalo con alegría, en familia y con prudencia en cada desfile.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #CarnavalVegano #LaVega"
+ },
+ {
+  "id": "patronales-la-antigua",
+  "ambito": "municipal",
+  "categoria": "celebracion",
+  "regla": "primer-lunes-agosto",
+  "fechas": {},
+  "nota": "Inicio de las Fiestas Patronales Nuestra Señora de La Antigua (Ayuntamiento): 6 ago 2025, 3 ago 2026. Cada julio se investiga la fecha real en ayuntamientolavega.gob.do y se escribe en fechas, p. ej. {\"2027\": \"2027-08-02\"}. Sin dato, se usa el primer lunes de agosto.",
+  "titulo": "¡Felices Fiestas Patronales!",
+  "mensaje": "Nuestra Señora de La Antigua. La Vega celebra sus tradiciones.",
+  "caption": "¡Felices Fiestas Patronales Nuestra Señora de La Antigua! 🎉\n\nLa Vega se viste de fiesta para celebrar sus tradiciones, su cultura y el orgullo de ser veganos. Disfrútalas en familia y con prudencia.\n\nDe parte de todo el equipo de Clafemar.",
+  "hashtags": "#Clafemar #FiestasPatronales #LaVega"
+ }
+]

@@ -1,0 +1,1 @@
+{"name":"clafemar-instagram","private":true,"description":"Publicación automática de los posts festivos de Clafemar en Instagram","dependencies":{"playwright":"^1.48.0"}}

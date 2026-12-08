@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Plantilla post festivo · Clafemar</title>
+<style>
+@font-face{font-family:'EB Garamond';src:url(fuentes/EBGaramond-normal.woff2) format('woff2');font-weight:400 800;font-style:normal}
+@font-face{font-family:'EB Garamond';src:url(fuentes/EBGaramond-italic.woff2) format('woff2');font-weight:400 800;font-style:italic}
+@font-face{font-family:'Source Sans 3';src:url(fuentes/SourceSans3-normal.woff2) format('woff2');font-weight:200 900}
+:root{--navy:#023E6A;--deep:#012B4A;--celeste:#8EABB9;--claro:#C6D5DC;--niebla:#F3F6F8;--oro:#C9A44C}
+*{box-sizing:border-box;margin:0}
+body{background:#777}
+#post{width:1080px;height:1350px;position:relative;overflow:hidden;display:flex;flex-direction:column;padding:104px 96px 88px;font-family:'Source Sans 3',Arial,sans-serif}
+.deco{position:absolute;inset:0;pointer-events:none}
+.contenido{position:relative;flex:1;display:flex;flex-direction:column}
+.fecha{font-weight:700;font-size:30px;letter-spacing:.22em;text-transform:uppercase}
+.numero{font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:330px;line-height:.85;letter-spacing:-.02em}
+.titulo{font-family:'EB Garamond',Georgia,serif;font-weight:600;font-size:96px;line-height:1.02}
+.mensaje{font-family:'EB Garamond',Georgia,serif;font-style:italic;font-size:44px;line-height:1.25}
+.logo{position:relative;height:118px;display:flex;align-items:flex-end}
+.logo img{height:118px}
+
+/* ---------- PATRIAS: solemne y orgulloso ---------- */
+.patria{background:linear-gradient(165deg,#034B80 0%,var(--navy) 45%,var(--deep) 100%);color:#FBFCFD}
+.patria .fecha{color:var(--celeste)}
+.patria .tricolor{display:flex;margin:34px 0 0;height:10px;width:216px}
+.patria .tricolor i{flex:1}
+.patria .numero{color:var(--celeste);margin-top:auto}
+.patria .titulo{font-size:84px;margin-top:18px}
+.patria .mensaje{color:#C9D8E2;margin:34px 0 72px;max-width:820px}
+.patria.sin-numero .titulo{margin-top:auto;font-size:104px}
+
+/* ---------- RELIGIOSAS: respetuoso y sobrio ---------- */
+.religiosa{background:radial-gradient(ellipse 760px 760px at 50% 44%,#FFFFFF 0%,#F8FAFB 40%,#E4ECF0 100%);color:var(--navy);text-align:center;align-items:center}
+.religiosa .contenido{align-items:center;width:100%}
+.religiosa .contenido{justify-content:center}
+.religiosa .fecha{color:#5E7F94}
+.religiosa .orn{display:flex;align-items:center;gap:18px;margin:34px 0}
+.religiosa .orn i{display:block;width:120px;height:2px;background:var(--celeste)}
+.religiosa .orn b{display:block;width:14px;height:14px;background:var(--celeste);transform:rotate(45deg)}
+.religiosa .titulo{font-size:92px;max-width:860px}
+.religiosa .mensaje{color:#35658A;margin-top:40px;max-width:780px}
+.religiosa .logo{justify-content:center;width:100%}
+
+/* ---------- CELEBRACIONES: cálido y cercano ---------- */
+.celebracion{background:linear-gradient(170deg,#FFFFFF 0%,#F3F6F8 55%,#DCE6EC 100%);color:var(--navy)}
+.celebracion .fecha{color:#8A6D22}
+.celebracion .titulo{font-size:132px;margin-top:auto;line-height:.98}
+.celebracion .barra{width:160px;height:10px;background:var(--oro);border-radius:5px;margin:44px 0 36px}
+.celebracion .mensaje{color:#35658A;margin-bottom:72px;max-width:820px}
+</style></head>
+<body>
+<div id="post"></div>
+<script>
+// Datos por URL: plantilla.html?d={"categoria":"patria","fecha":"27 de febrero","numero":"183","titulo":"...","mensaje":"..."}
+const ejemplo={categoria:"patria",fecha:"27 de febrero",numero:"183",titulo:"años de Independencia Nacional",mensaje:"Honramos a quienes construyeron una patria libre."};
+let d=ejemplo; try{const q=new URLSearchParams(location.search).get('d'); if(q) d=JSON.parse(q)}catch(e){}
+window.render=function(d){
+  const p=document.getElementById('post'); p.className=d.categoria+(d.numero?'':' sin-numero');
+  const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  let deco='',body='';
+  const logo={patria:'logos/clafemar_logo_negativo.svg',religiosa:'logos/clafemar_logo_color.svg',celebracion:'logos/clafemar_logo_color.svg'}[d.categoria];
+  if(d.categoria==='patria'){
+    deco=`<svg class="deco" viewBox="0 0 1080 1350"><g fill="none" stroke-width="16">
+      <circle cx="1010" cy="140" r="330" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <circle cx="1010" cy="140" r="410" stroke="#8EABB9" stroke-opacity=".12"/>
+      <circle cx="1010" cy="140" r="490" stroke="#FFFFFF" stroke-opacity=".05"/></g></svg>`;
+    body=`<p class="fecha">${esc(d.fecha)}</p><div class="tricolor"><i style="background:#002D62;outline:2px solid #FFFFFF33"></i><i style="background:#FFFFFF"></i><i style="background:#CE1126"></i></div>
+      ${d.numero?`<p class="numero">${esc(d.numero)}</p>`:''}<h1 class="titulo">${esc(d.titulo)}</h1><p class="mensaje">${esc(d.mensaje)}</p>`;
+  } else if(d.categoria==='religiosa'){
+    deco=`<svg class="deco" viewBox="0 0 1080 1350"><g fill="none" stroke="#8EABB9">
+      <circle cx="540" cy="600" r="420" stroke-opacity=".30" stroke-width="2"/>
+      <circle cx="540" cy="600" r="470" stroke-opacity=".20" stroke-width="2"/>
+      <circle cx="540" cy="600" r="525" stroke-opacity=".12" stroke-width="2"/>
+      <circle cx="540" cy="600" r="585" stroke-opacity=".07" stroke-width="2"/></g></svg>`;
+    body=`<p class="fecha">${esc(d.fecha)}</p><div class="orn"><i></i><b></b><i></i></div><h1 class="titulo">${esc(d.titulo)}</h1><p class="mensaje">${esc(d.mensaje)}</p>`;
+  } else {
+    // confeti con semilla fija: el mismo resultado en cada render
+    let s=7; const r=()=>(s=(s*16807)%2147483647)/2147483647; const cols=['#023E6A','#8EABB9','#C9A44C','#C6D5DC','#C9A44C'];
+    let c=''; for(let i=0;i<46;i++){const x=r()*1080,y=r()*560,col=cols[i%5],rot=r()*180,k=r();
+      c+= k<.45?`<rect x="${x}" y="${y}" width="${14+r()*16}" height="${6+r()*5}" rx="3" fill="${col}" transform="rotate(${rot} ${x} ${y})" opacity=".9"/>`
+              :`<circle cx="${x}" cy="${y}" r="${4+r()*7}" fill="${col}" opacity="${.5+r()*.5}"/>`;}
+    deco=`<svg class="deco" viewBox="0 0 1080 1350">${c}<g fill="none" stroke-width="14"><circle cx="1080" cy="1350" r="300" stroke="#8EABB9" stroke-opacity=".18"/><circle cx="1080" cy="1350" r="380" stroke="#C9A44C" stroke-opacity=".16"/></g></svg>`;
+    body=`<p class="fecha">${esc(d.fecha)}</p><h1 class="titulo">${esc(d.titulo)}</h1><div class="barra"></div><p class="mensaje">${esc(d.mensaje)}</p>`;
+  }
+  p.innerHTML=`${deco}<div class="contenido">${body}</div><div class="logo"><img src="${logo}" alt="Clafemar Corredor de Seguros"></div>`;
+};
+render(d);
+</script>
+</body></html>
