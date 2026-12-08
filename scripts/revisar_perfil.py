@@ -1,0 +1,51 @@
+"""Revisa el perfil de Instagram (solo lectura): datos del perfil y publicaciones visibles.
+
+Las publicaciones archivadas no aparecen en la API, así que la lista muestra
+exactamente lo que se ve en la cuadrícula.
+
+Uso:  META_TOKEN=xxxx IG_USER_ID=yyyy python scripts/revisar_perfil.py
+"""
+import json, os, sys, urllib.parse, urllib.request
+
+GRAPH = os.environ.get("GRAPH_BASE", "https://graph.facebook.com")
+VERSION = os.environ.get("GRAPH_VERSION", "v26.0")
+
+
+def get(url, params=None):
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
+    with urllib.request.urlopen(url, timeout=30) as r:
+        return json.load(r)
+
+
+def main():
+    token, ig = os.environ.get("META_TOKEN"), os.environ.get("IG_USER_ID")
+    if not token or not ig:
+        sys.exit("Faltan META_TOKEN o IG_USER_ID.")
+    base = f"{GRAPH}/{VERSION}/{ig}"
+    perfil = get(base, {"fields": "username,name,biography,website,media_count,followers_count,follows_count",
+                        "access_token": token})
+    medios, url = [], f"{base}/media"
+    params = {"fields": "id,caption,timestamp,media_type,media_product_type,permalink,thumbnail_url,media_url",
+              "limit": 100, "access_token": token}
+    while url:
+        page = get(url, params)
+        medios += page.get("data", [])
+        url, params = page.get("paging", {}).get("next"), None
+    for m in medios:  # por seguridad, descarta cualquier URL que contenga el token
+        for k in ("media_url", "thumbnail_url"):
+            if token in (m.get(k) or ""):
+                m.pop(k)
+    print("PERFIL")
+    for k in ("username", "name", "biography", "website", "media_count", "followers_count", "follows_count"):
+        print(f"  {k}: {perfil.get(k)}")
+    print(f"\nPUBLICACIONES VISIBLES: {len(medios)} (de la más reciente a la más antigua)")
+    for i, m in enumerate(medios, 1):
+        cap = (m.get("caption") or "").replace("\n", " ")[:140]
+        print(f"{i:3}. {m['timestamp'][:10]} {m.get('media_product_type','')}/{m.get('media_type','')} {m.get('permalink','')}\n     {cap}")
+    with open("perfil_instagram.json", "w", encoding="utf-8") as f:
+        json.dump({"perfil": perfil, "publicaciones": medios}, f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
