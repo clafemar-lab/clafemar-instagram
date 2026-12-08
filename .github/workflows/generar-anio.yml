@@ -1,0 +1,34 @@
+name: Generar posts del próximo año
+
+on:
+  schedule:
+    - cron: "23 14 1 11 *"   # cada 1 de noviembre: prepara el año siguiente con tiempo para revisarlo
+  workflow_dispatch:
+    inputs:
+      anio:
+        description: "Año a generar (vacío = el próximo)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install && npx playwright install --with-deps chromium
+      - name: Generar imágenes y textos
+        run: |
+          ANIO="${{ inputs.anio }}"
+          if [ -z "$ANIO" ]; then ANIO=$(( $(date +%Y) + 1 )); fi
+          node festivos/generar.js "$ANIO"
+      - name: Guardar
+        run: |
+          git config user.name "clafemar-bot"
+          git config user.email "clafemar-bot@users.noreply.github.com"
+          git add publicaciones
+          git diff --cached --quiet || (git commit -m "Posts festivos generados" && git push)
