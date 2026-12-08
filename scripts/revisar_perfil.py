@@ -43,8 +43,38 @@ def main():
     for i, m in enumerate(medios, 1):
         cap = (m.get("caption") or "").replace("\n", " ")[:140]
         print(f"{i:3}. {m['timestamp'][:10]} {m.get('media_product_type','')}/{m.get('media_type','')} {m.get('permalink','')}\n     {cap}")
+    if os.environ.get("HOJA") == "1":
+        hoja(medios)
     with open("perfil_instagram.json", "w", encoding="utf-8") as f:
         json.dump({"perfil": perfil, "publicaciones": medios}, f, ensure_ascii=False, indent=1)
+
+
+def hoja(medios, lado=150, cols=10):
+    """Imprime en el registro una hoja de miniaturas numeradas (JPG en base64)."""
+    import base64, io
+    from PIL import Image, ImageDraw
+    filas = (len(medios) + cols - 1) // cols
+    img = Image.new("RGB", (cols * lado, filas * lado), "white")
+    d = ImageDraw.Draw(img)
+    for i, m in enumerate(medios):
+        x, y = (i % cols) * lado, (i // cols) * lado
+        url = m.get("thumbnail_url") or m.get("media_url")
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                t = Image.open(io.BytesIO(r.read())).convert("RGB")
+            t.thumbnail((lado, lado))
+            img.paste(t, (x, y))
+        except Exception:
+            d.rectangle([x, y, x + lado - 1, y + lado - 1], fill="#cccccc")
+        d.rectangle([x, y, x + 34, y + 20], fill="black")
+        d.text((x + 4, y + 4), str(i + 1), fill="white")
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=70)
+    b = base64.b64encode(buf.getvalue()).decode()
+    print("HOJA_INICIO")
+    for k in range(0, len(b), 8000):
+        print(b[k:k + 8000])
+    print("HOJA_FIN")
 
 
 if __name__ == "__main__":

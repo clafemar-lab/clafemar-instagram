@@ -2,6 +2,11 @@ name: Revisar perfil de Instagram
 # Solo lectura: lista el perfil y las publicaciones visibles (las archivadas no aparecen).
 on:
   workflow_dispatch:
+    inputs:
+      hoja:
+        description: "Incluir hoja de miniaturas en el registro"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -12,8 +17,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install pillow
+        if: ${{ inputs.hoja }}
       - name: Revisar perfil
         env:
+          HOJA: ${{ inputs.hoja && '1' || '0' }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/revisar_perfil.py
