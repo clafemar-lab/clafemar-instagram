@@ -1,0 +1,15 @@
+[
+ {"id":"reel-antes-de-la-carretera","fecha":"2026-12-13","dur":18,"escenas":[
+  {"a":0,"b":3.2,"k":"intro","eb":"Fiestas tranquilas","t":"¿Vas al campo estas fiestas?","ic":"auto"},
+  {"a":3.2,"b":7.2,"k":"paso","n":"1","t":"Confirma que tu póliza esté vigente","ic":"documento"},
+  {"a":7.2,"b":11.2,"k":"paso","n":"2","t":"Guarda el número de asistencia de tu aseguradora","ic":"tel24"},
+  {"a":11.2,"b":15.2,"k":"paso","n":"3","t":"Conoce tu deducible","s":"Lo que pagas tú en un siniestro","ic":"calcular"},
+  {"a":15.2,"b":18,"k":"cierre","t":"Revisemos juntos tu póliza"}]},
+ {"id":"reel-accidente-4-pasos","fecha":"2026-12-20","dur":24,"escenas":[
+  {"a":0,"b":3.6,"k":"intro","eb":"Guárdalo","t":"Si tienes un accidente, mantén la calma","ic":"escudo"},
+  {"a":3.6,"b":7.6,"k":"paso","n":"1","t":"Si hay heridos, llama al&nbsp;911","ic":"casco"},
+  {"a":7.6,"b":11.8,"k":"paso","n":"2","t":"Llama a la asistencia de tu póliza","s":"El número está en tu carnet","ic":"tel24"},
+  {"a":11.8,"b":15.8,"k":"paso","n":"3","t":"Toma fotos","s":"Vehículos, placas y lugar","ic":"camara"},
+  {"a":15.8,"b":20,"k":"paso","n":"4","t":"Escríbenos:<br>809&#8209;573&#8209;6655","s":"A cualquier hora","ic":"chat"},
+  {"a":20,"b":24,"k":"cierre","t":"Guárdalo y compártelo"}]}
+]

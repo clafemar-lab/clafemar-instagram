@@ -2,7 +2,9 @@ name: Publicar post festivo
 
 on:
   schedule:
-    - cron: "7 13 * * *"   # todos los días a las 9:07 a. m. hora de RD (13:07 UTC): festivos y posts programados aprobados
+    - cron: "7 13 * * *"    # 9:07 a. m. hora de RD: festivos y programados de la mañana
+    - cron: "37 16 * * *"   # 12:37 p. m. hora de RD: programados de mediodía (horario pico 12–3 p. m.)
+    - cron: "7 23 * * *"    # 7:07 p. m. hora de RD: programados de la noche (horario pico 6–9 p. m.)
   workflow_dispatch:
     inputs:
       fecha:
@@ -43,10 +45,10 @@ jobs:
           if [ "$(date -u +%d)" = "01" ]; then date -u +%F > ultima_revision.txt; fi
       - name: Guardar registro de publicaciones
         run: |
-          if ! git diff --quiet publicados.json || [ -n "$(git status --porcelain ultima_revision.txt)" ]; then
+          if [ -n "$(git status --porcelain publicados.json ultima_revision.txt)" ]; then
             git config user.name "clafemar-bot"
             git config user.email "clafemar-bot@users.noreply.github.com"
             git add publicados.json ultima_revision.txt
             git commit -m "Registro de publicaciones"
-            git push
+            git pull --rebase -q origin "${{ github.ref_name }}" && git push
           fi

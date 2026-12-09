@@ -1,0 +1,30 @@
+// Íconos de línea de la marca (viewBox 0 0 120 120, trazo = currentColor).
+const ICONOS={
+avion:'<path d="M60 10c5 0 8 6 8 12v26l38 22v10l-38-10v22l12 10v8l-20-6-20 6v-8l12-10V70l-38 10V70l38-22V22c0-6 3-12 8-12z"/>',
+cruz:'<rect x="18" y="18" width="84" height="84" rx="22"/><path d="M60 38v44M38 60h44"/>',
+reloj:'<circle cx="60" cy="62" r="40"/><path d="M60 38v26l16 10M44 14h32"/>',
+maleta:'<rect x="18" y="38" width="84" height="62" rx="12"/><path d="M44 38V28a8 8 0 0 1 8-8h16a8 8 0 0 1 8 8v10M40 38v62M80 38v62"/><path d="M34 108h8M78 108h8"/>',
+tel24:'<path d="M28 22h18l8 20-11 8a44 44 0 0 0 22 22l8-11 20 8v18c0 6-4 10-10 10A76 76 0 0 1 18 32c0-6 4-10 10-10z"/><circle cx="88" cy="32" r="18"/><path d="M88 22v10l7 5"/>',
+familia:'<circle cx="38" cy="34" r="12"/><circle cx="82" cy="34" r="12"/><circle cx="60" cy="62" r="9"/><path d="M14 98c0-16 10-28 24-28 6 0 11 2 15 6M106 98c0-16-10-28-24-28-6 0-11 2-15 6M44 106c0-10 7-18 16-18s16 8 16 18"/>',
+corazon:'<path d="M60 100S16 74 16 44c0-14 10-24 22-24 10 0 17 6 22 14 5-8 12-14 22-14 12 0 22 10 22 24 0 30-44 56-44 56z"/>',
+pregunta:'<circle cx="60" cy="60" r="44"/><path d="M46 46c0-8 6-14 14-14s14 6 14 13c0 10-14 12-14 22M60 82v2"/>',
+calcular:'<rect x="26" y="14" width="68" height="92" rx="12"/><rect x="38" y="26" width="44" height="18" rx="4"/><path d="M42 60h4M58 60h4M74 60h4M42 76h4M58 76h4M74 76h4M42 92h4M58 92h20"/>',
+casa:'<path d="M16 58L60 20l44 38M28 48v54h64V48"/><path d="M50 102V74h20v28"/>',
+llama:'<path d="M60 106c-20 0-32-14-32-30 0-18 16-26 18-46 12 8 18 18 18 28 4-4 6-10 6-14 10 8 22 18 22 32 0 16-12 30-32 30z"/><path d="M60 106c-8 0-14-6-14-14 0-8 8-12 10-20 8 6 18 12 18 20 0 8-6 14-14 14z"/>',
+enchufe:'<path d="M44 14v22M76 14v22M30 36h60v18a30 30 0 0 1-60 0zM60 84v22"/>',
+llave:'<circle cx="38" cy="62" r="22"/><circle cx="38" cy="62" r="6"/><path d="M60 62h46M92 62v14M80 62v10"/>',
+camara:'<path d="M14 40a8 8 0 0 1 8-8h16l8-12h28l8 12h16a8 8 0 0 1 8 8v52a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z"/><circle cx="60" cy="64" r="20"/>',
+huella:'<ellipse cx="60" cy="80" rx="22" ry="18"/><ellipse cx="30" cy="54" rx="9" ry="12"/><ellipse cx="48" cy="32" rx="9" ry="12"/><ellipse cx="72" cy="32" rx="9" ry="12"/><ellipse cx="90" cy="54" rx="9" ry="12"/>',
+placa:'<path d="M24 30c0-6 16-12 36-12s36 6 36 12-16 12-36 12-36-6-36-12z"/><circle cx="60" cy="50" r="6"/><circle cx="60" cy="80" r="22"/><path d="M60 92s-10-6-10-12a5 5 0 0 1 10-2 5 5 0 0 1 10 2c0 6-10 12-10 12z"/>',
+destello:'<path d="M60 14v24M60 82v24M14 60h24M82 60h24M28 28l16 16M76 76l16 16M92 28L76 44M44 76L28 92"/><circle cx="60" cy="60" r="8"/>',
+estetoscopio:'<path d="M30 16v30a22 22 0 0 0 44 0V16M30 16h-6M74 16h6M52 68v10a20 20 0 0 0 40 0V66"/><circle cx="92" cy="58" r="9"/>',
+auto:'<path d="M27 84h-9a4 4 0 0 1-4-4V70a8 8 0 0 1 6-8l18-4 14-16a14 14 0 0 1 10-4h20a14 14 0 0 1 11 5l13 15 6 1a8 8 0 0 1 7 8v13a4 4 0 0 1-4 4h-10M49 84h24"/><path d="M50 58h44"/><circle cx="38" cy="84" r="11"/><circle cx="84" cy="84" r="11"/>',
+documento:'<path d="M30 12h40l22 22v74H30z"/><path d="M70 12v22h22M44 56h34M44 72h34M44 88h22"/>',
+escudo:'<path d="M60 12l40 14v28c0 28-18 46-40 54-22-8-40-26-40-54V26z"/><path d="M42 60l12 12 24-24"/>',
+chat:'<path d="M20 24h80a8 8 0 0 1 8 8v46a8 8 0 0 1-8 8H50l-22 18V86h-8a8 8 0 0 1-8-8V32a8 8 0 0 1 8-8z"/><path d="M40 54h2M60 54h2M80 54h2"/>',
+ubicacion:'<path d="M60 108S26 72 26 46a34 34 0 0 1 68 0c0 26-34 62-34 62z"/><circle cx="60" cy="46" r="12"/>',
+arbol:'<path d="M60 12l22 30H70l24 30H80l20 24H20l20-24H26l24-30H38z"/><path d="M60 96v14"/>',
+regalo:'<rect x="18" y="46" width="84" height="22" rx="4"/><path d="M26 68v38h68V68M60 46v60M60 46c-8-14-28-20-30-6s22 6 30 6c8 0 32 8 30-6s-22-8-30 6"/>',
+casco:'<path d="M60 14l40 14v28c0 28-18 46-40 54-22-8-40-26-40-54V28z"/><path d="M60 40v34M43 57h34"/>'
+};
+function icono(n,c,w){return `<svg viewBox="0 0 120 120" fill="none" stroke="${c||'currentColor'}" stroke-width="${w||5}" stroke-linecap="round" stroke-linejoin="round">${ICONOS[n]}</svg>`;}

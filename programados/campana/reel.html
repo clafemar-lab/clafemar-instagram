@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:G;src:url(../../festivos/fuentes/EBGaramond-normal.woff2)}
+@font-face{font-family:G;src:url(../../festivos/fuentes/EBGaramond-italic.woff2);font-style:italic}
+@font-face{font-family:S;src:url(../../festivos/fuentes/SourceSans3-normal.woff2)}
+html,body{margin:0}
+#r{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:S;color:#fff;background:radial-gradient(110% 70% at 30% 20%,#0A4E80 0%,#023E6A 52%,#012B4A 100%)}
+.arcw{position:absolute;left:50%;margin-left:-620px;top:180px;width:1240px;height:415px;overflow:hidden;opacity:.08;-webkit-mask-image:radial-gradient(18% 32% at 50% 100%,transparent 60%,#000 100%)}
+.arcw img{width:100%;display:block}
+.esc{position:absolute;left:96px;right:96px;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:300px}
+.eb{font-size:30px;letter-spacing:8px;text-transform:uppercase;color:#8EABB9}
+h1{font-family:G;font-weight:600;font-size:104px;line-height:1.06;margin:28px 0 0}
+.n{font-family:G;font-size:220px;line-height:1;color:#8EABB9}
+.ic{width:230px;height:230px;color:#8EABB9;margin-bottom:56px}
+.sub{font-size:52px;color:#DCE6EC;margin-top:34px}
+.bar{width:100px;height:4px;background:#8EABB9;border-radius:2px;margin-top:40px}
+.wa{display:inline-flex;align-items:center;gap:20px;margin-top:60px;padding:26px 46px;border-radius:70px;border:2px solid #8EABB9;font-size:48px}
+#logo{position:absolute;left:50%;margin-left:-130px;bottom:420px;height:72px}
+</style></head><body><div id="r"><div class="arcw"><img id="arcimg" src="../logos/clafemar_isotipo_blanco.svg"></div><div id="e"></div><img id="logo" src="../logos/clafemar_logo_sin_descriptor_blanco.svg"></div>
+<script src="iconos.js"></script><script>
+let R;const wa=`<svg width="54" height="54" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"><path d="M32 8A23 23 0 0 0 12.3 42.8L9 55l12.5-3.3A23 23 0 1 0 32 8z"/><path fill="#fff" stroke="none" d="M24 20.5c.6-.6 1.6-.7 2.2 0l2.6 4.2c.5.8.3 1.6-.3 2.3l-1.3 1.3c1.3 3.1 3.9 5.7 7 7l1.3-1.3c.7-.6 1.5-.8 2.3-.3l4.2 2.6c.8.5.8 1.6 0 2.2l-1.8 1.8c-1.3 1.3-3.2 1.6-4.9 1-5.8-2.3-10.4-6.9-12.7-12.7-.6-1.7-.3-3.6 1-4.9z"/></svg>`;
+const ez=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+function html(s){
+ if(s.k==='intro') return `<div class="ic" data-d="0">${icono(s.ic,null,3.4)}</div><div class="eb" data-d=".15">${s.eb}</div><h1 data-d=".3">${s.t}</h1>`;
+ if(s.k==='paso') return `<div class="ic" data-d="0" style="width:190px;height:190px;margin-bottom:20px">${icono(s.ic,null,3.6)}</div><div class="n" data-d=".12">${s.n}</div><h1 data-d=".25" style="font-size:96px">${s.t}</h1>${s.s?`<div class="bar" data-d=".4"></div><div class="sub" data-d=".45">${s.s}</div>`:''}`;
+ return `<h1 data-d=".1" style="font-style:italic;font-weight:400;font-size:112px">${s.t}</h1><div class="bar" data-d=".25"></div><div data-d=".4"><div class="wa">${wa}809-573-6655</div></div>`;
+}
+function frame(t){
+ const s=R.escenas.find(x=>t>=x.a&&t<x.b)||R.escenas[R.escenas.length-1];
+ const e=document.getElementById('e');
+ if(e.dataset.k!==String(s.a)){e.dataset.k=s.a;e.innerHTML=`<div class="esc">${html(s)}</div>`;}
+ const lt=t-s.a, out=s.b-t, ultimo=s===R.escenas[R.escenas.length-1];
+ e.querySelectorAll('[data-d]').forEach(el=>{const p=ez((lt-+el.dataset.d)/.55);const q=ultimo?1:ez(out/.35);
+  el.style.opacity=Math.min(p,q);el.style.transform=`translateY(${(1-p)*40-(1-q)*20}px)`;});
+ const lg=document.getElementById('logo');lg.style.opacity=s.k==='cierre'?ez(lt/.6):.85;
+ document.querySelector('.arcw').style.transform=`translateX(${Math.sin(t/4)*30}px)`;
+}
+</script></body></html>

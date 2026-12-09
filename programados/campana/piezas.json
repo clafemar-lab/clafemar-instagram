@@ -1,0 +1,656 @@
+{
+ "carruseles": [
+  {
+   "id": "viaje-5-coberturas",
+   "fecha": "2026-12-10",
+   "hora": "19:00",
+   "eb": "Seguro de viaje",
+   "slides": [
+    {
+     "k": "portada",
+     "t": "¿Viajas estas fiestas?",
+     "s": "5 coberturas que tu seguro de viaje debería tener",
+     "ic": "avion"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "Gastos médicos de emergencia",
+     "s": "Atención si enfermas o tienes un accidente lejos de casa.",
+     "ic": "cruz"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "Cancelación o retraso de vuelo",
+     "s": "Respaldo si tu viaje se cancela o se retrasa por una causa cubierta.",
+     "ic": "reloj"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "Equipaje perdido o demorado",
+     "s": "Apoyo si tu maleta no llega contigo.",
+     "ic": "maleta"
+    },
+    {
+     "k": "punto",
+     "n": "04",
+     "t": "Asistencia 24 horas",
+     "s": "Una línea de ayuda a cualquier hora, estés donde estés.",
+     "ic": "tel24"
+    },
+    {
+     "k": "punto",
+     "n": "05",
+     "t": "Traslado o repatriación médica",
+     "tam": 76,
+     "s": "Si hace falta, te trasladan a un centro adecuado o de regreso a casa, según tu póliza.",
+     "ic": "casco"
+    },
+    {
+     "k": "cierre",
+     "t": "Revisemos juntos tu póliza",
+     "s": "Cada póliza es distinta. Escríbenos y te lo explicamos en simple."
+    }
+   ],
+   "texto": "¿Viajas estas fiestas? ✈️ Antes de hacer la maleta, revisa que tu seguro de viaje te acompañe.\n\nEstas son cinco coberturas que conviene tener:\n• Gastos médicos de emergencia\n• Cancelación o retraso de vuelo\n• Equipaje perdido o demorado\n• Asistencia 24 horas\n• Traslado o repatriación médica\n\nCada póliza es distinta. Si tienes dudas sobre la tuya, escríbenos: te lo explicamos en simple.\n\nGuárdalo para tu próximo viaje 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeViaje #ViajarTranquilo"
+  },
+  {
+   "id": "vida-en-simple",
+   "fecha": "2026-12-14",
+   "hora": "12:30",
+   "eb": "Seguro de vida",
+   "slides": [
+    {
+     "k": "portada",
+     "t": "Seguro de vida, <i>explicado en simple</i>",
+     "s": "Tres preguntas para entenderlo en un minuto.",
+     "ic": "familia"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "¿Qué es?",
+     "s": "Un respaldo económico para las personas que dependen de ti.",
+     "ic": "escudo"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "¿Para quién?",
+     "s": "Si alguien depende de tus ingresos: hijos, pareja o padres.",
+     "ic": "corazon"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "¿Cuánto asegurar?",
+     "s": "Depende de tus gastos, tus deudas y las metas de tu familia. No hay una cifra igual para todos.",
+     "ic": "calcular"
+    },
+    {
+     "k": "cierre",
+     "t": "Te ayudamos a calcularlo",
+     "s": "En estas fechas pensamos en quienes más queremos. Escríbenos y vemos qué opción se ajusta a ti."
+    }
+   ],
+   "texto": "Seguro de vida: te lo explicamos en simple 🤝\n\nEs un respaldo económico para las personas que dependen de ti: hijos, pareja o padres.\n\n¿Cuánto asegurar? Depende de tus gastos, tus deudas y las metas de tu familia, como los estudios de tus hijos. No hay una cifra igual para todos.\n\nEn estas fechas pensamos en quienes más queremos. Si quieres saber qué opción se ajusta a ti, escríbenos por mensaje directo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeVida"
+  },
+  {
+   "id": "diaspora-cobertura-medica",
+   "fecha": "2026-12-17",
+   "hora": "19:00",
+   "eb": "Salud internacional",
+   "slides": [
+    {
+     "k": "portada",
+     "t": "¿Vienes a RD estas Navidades?",
+     "s": "Antes de llegar, revisa tu cobertura médica.",
+     "ic": "ubicacion"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "Tu seguro de EE. UU. podría cubrirte poco aquí",
+     "tam": 72,
+     "s": "Muchos planes de Estados Unidos cubren poco o nada fuera de ese país.",
+     "ic": "documento"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "Un seguro de viaje puede cubrir emergencias durante tu estadía",
+     "tam": 68,
+     "s": "Disfruta a tu familia con la tranquilidad de estar respaldado.",
+     "ic": "avion"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "¿Tus padres viven en RD?",
+     "s": "Puedes asegurarlos desde allá con un plan de salud local o internacional, y nosotros les atendemos en La Vega.",
+     "ic": "familia"
+    },
+    {
+     "k": "cierre",
+     "t": "Escríbenos por WhatsApp",
+     "s": "Comparte esto con quien viene a casa estas fiestas."
+    }
+   ],
+   "texto": "¿Vienes a RD estas Navidades? ✈️ Antes de llegar, revisa tu cobertura médica.\n\nMuchos seguros de salud de Estados Unidos podrían cubrir poco o nada fuera de ese país. Un seguro de viaje puede cubrir emergencias durante tu estadía.\n\n¿Tus padres viven aquí? Puedes asegurarlos desde allá con un plan de salud local o internacional, y nosotros les atendemos en La Vega.\n\nComparte esto con quien viene a casa estas fiestas 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SaludInternacional #DominicanosEnUSA"
+  },
+  {
+   "id": "hogar-vacaciones",
+   "fecha": "2026-12-21",
+   "hora": "12:30",
+   "eb": "Seguro de hogar",
+   "slides": [
+    {
+     "k": "portada",
+     "t": "¿Te vas de vacaciones?",
+     "s": "Deja tu casa protegida antes de salir.",
+     "ic": "casa"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "Cierra el gas y desconecta los equipos",
+     "tam": 74,
+     "s": "Evitas riesgos mientras la casa está sola.",
+     "ic": "enchufe"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "Alguien de confianza que pase por casa",
+     "tam": 74,
+     "s": "Que recoja el correo y encienda alguna luz de vez en cuando.",
+     "ic": "llave"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "Publica tus fotos del viaje al regresar",
+     "tam": 74,
+     "s": "No mientras estás fuera.",
+     "ic": "camara"
+    },
+    {
+     "k": "cierre",
+     "t": "¿Tu póliza cubre el contenido de tu casa?",
+     "tam": 80,
+     "s": "Revisa que proteja lo que hay dentro, no solo la estructura. Escríbenos y lo vemos juntos."
+    }
+   ],
+   "texto": "¿Te vas de vacaciones? 🏠 Deja tu casa lista antes de salir.\n\n• Cierra la llave del gas y desconecta los equipos.\n• Pide a alguien de confianza que pase de vez en cuando.\n• Comparte las fotos del viaje al regresar, no mientras estás fuera.\n• Revisa si tu póliza de hogar cubre el contenido, es decir, lo que hay dentro de tu casa, y no solo la estructura.\n\n¿Dudas sobre tu póliza? Escríbenos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeHogar"
+  },
+  {
+   "id": "mascotas-fuegos",
+   "fecha": "2026-12-23",
+   "hora": "12:30",
+   "eb": "Seguro de mascotas",
+   "slides": [
+    {
+     "k": "portada",
+     "t": "Fuegos artificiales: <i>cómo ayudar a tu mascota</i>",
+     "tam": 92,
+     "s": "Cuatro gestos sencillos para estas fiestas.",
+     "ic": "huella"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "Un espacio tranquilo dentro de casa",
+     "tam": 76,
+     "s": "Cerrado, con su cama y algo que huela a ti.",
+     "ic": "casa"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "Collar con placa de identificación",
+     "tam": 76,
+     "s": "Si se asusta y se escapa, será más fácil encontrarla.",
+     "ic": "placa"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "Nunca sola en el patio durante los fuegos",
+     "tam": 76,
+     "s": "El ruido la asusta menos si está dentro y acompañada.",
+     "ic": "destello"
+    },
+    {
+     "k": "cierre",
+     "t": "Consulta a tu veterinario con tiempo",
+     "tam": 84,
+     "s": "Si es muy nerviosa, pide consejo antes del 31. Un seguro de mascotas puede ayudarte con los gastos veterinarios, según tu póliza."
+    }
+   ],
+   "texto": "¿Tu mascota se asusta con los fuegos artificiales? 🐾 Así puedes ayudarla estas fiestas:\n\n• Prepárale un espacio tranquilo y cerrado dentro de casa.\n• Ponle un collar con placa de identificación.\n• No la dejes sola en el patio durante los fuegos.\n• Si es muy nerviosa, consulta a tu veterinario con tiempo.\n\nUn seguro de mascotas puede ayudarte con los gastos veterinarios, según tu póliza. Escríbenos si quieres conocer las opciones 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeMascotas"
+  }
+ ],
+ "historias": [
+  {
+   "fecha": "2026-12-09",
+   "orden": "1",
+   "nombre": "Encuesta de viaje",
+   "t": "¿Viajas estas fiestas?",
+   "s": "Cuéntanos tus planes",
+   "hueco": "Encuesta aquí",
+   "hy": 1120,
+   "ic": null
+  },
+  {
+   "fecha": "2026-12-10",
+   "orden": "1",
+   "nombre": "Quiz",
+   "t": "¿Tu tarjeta de crédito incluye seguro de viaje?",
+   "tam": 80,
+   "hueco": "Quiz aquí",
+   "hy": 1150
+  },
+  {
+   "fecha": "2026-12-10",
+   "orden": "2",
+   "nombre": "Respuesta del quiz",
+   "eb": "La respuesta",
+   "t": "Muchas tarjetas incluyen una cobertura básica.",
+   "tam": 80,
+   "s": "Revisa sus límites o escríbenos y te orientamos.",
+   "wa": 1
+  },
+  {
+   "fecha": "2026-12-11",
+   "orden": "1",
+   "nombre": "Apertura detrás de cámara",
+   "eb": "Detrás de cámara",
+   "t": "Así se vive la Navidad en Clafemar",
+   "it": 1,
+   "ic": "arbol",
+   "icy": 1060,
+   "luces": [
+    [
+     110,
+     420,
+     46,
+     0.9
+    ],
+    [
+     900,
+     360,
+     34,
+     0.8
+    ],
+    [
+     200,
+     760,
+     28,
+     0.7
+    ],
+    [
+     860,
+     820,
+     52,
+     0.9
+    ],
+    [
+     130,
+     1560,
+     40,
+     0.8
+    ],
+    [
+     920,
+     1520,
+     30,
+     0.7
+    ],
+    [
+     520,
+     330,
+     24,
+     0.6
+    ],
+    [
+     760,
+     600,
+     20,
+     0.6
+    ],
+    [
+     300,
+     560,
+     18,
+     0.6
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "orden": "2",
+   "nombre": "Cierre con enlace a WhatsApp",
+   "eb": "Seguro de viaje",
+   "t": "¿Viajas estas fiestas?",
+   "s": "Cotiza tu seguro de viaje por WhatsApp",
+   "hueco": "Sticker de enlace aquí",
+   "hy": 1180
+  },
+  {
+   "fecha": "2026-12-12",
+   "orden": "1",
+   "nombre": "Caja de preguntas",
+   "eb": "Seguro de vehículo",
+   "t": "¿Qué duda tienes sobre tu seguro de vehículo?",
+   "tam": 80,
+   "hueco": "Caja de preguntas aquí",
+   "hy": 1150
+  },
+  {
+   "fecha": "2026-12-15",
+   "orden": "1",
+   "nombre": "Portada de respuestas",
+   "eb": "Seguro de vehículo",
+   "t": "Tus preguntas, <i>nuestras respuestas</i>",
+   "ic": "chat",
+   "icy": 1100
+  },
+  {
+   "fecha": "2026-12-15",
+   "orden": "2",
+   "nombre": "Fondo para cada respuesta",
+   "eb": "Respondemos",
+   "t": "&nbsp;",
+   "s": "",
+   "hueco": "Pegue aquí la pregunta y escriba la respuesta",
+   "hy": 800
+  },
+  {
+   "fecha": "2026-12-15",
+   "orden": "3",
+   "nombre": "Encuesta de vida",
+   "eb": "Seguro de vida",
+   "t": "¿Tienes seguro de vida?",
+   "hueco": "Encuesta aquí",
+   "hy": 1120
+  },
+  {
+   "fecha": "2026-12-16",
+   "orden": "1",
+   "nombre": "Mito o realidad",
+   "eb": "¿Mito o realidad?",
+   "t": "«Mi seguro de salud local me cubre en el extranjero»",
+   "it": 1,
+   "tam": 80,
+   "hueco": "Quiz aquí",
+   "hy": 1200
+  },
+  {
+   "fecha": "2026-12-16",
+   "orden": "2",
+   "nombre": "Respuesta",
+   "eb": "La respuesta",
+   "t": "Por lo general, no.",
+   "s": "Para eso existen la salud internacional y el seguro de viaje.",
+   "ic": "avion",
+   "icy": 1120
+  },
+  {
+   "fecha": "2026-12-16",
+   "orden": "3",
+   "nombre": "Anuncio de mañana",
+   "eb": "Mañana en el feed",
+   "t": "¿Vienes a RD estas Navidades?",
+   "it": 1,
+   "s": "Lo que debes saber de tu cobertura médica",
+   "ic": "ubicacion",
+   "icy": 1140
+  },
+  {
+   "fecha": "2026-12-18",
+   "orden": "1",
+   "nombre": "Compartir el carrusel",
+   "eb": "Envíaselo",
+   "t": "¿Conoces a alguien que viene a RD estas fiestas?",
+   "tam": 80,
+   "hueco": "Sticker de enlace aquí",
+   "hy": 1180
+  },
+  {
+   "fecha": "2026-12-19",
+   "orden": "1",
+   "nombre": "Encuesta casa sola",
+   "eb": "Seguro de hogar",
+   "t": "¿Te vas de viaje estas fiestas y tu casa queda sola?",
+   "tam": 78,
+   "hueco": "Encuesta aquí",
+   "hy": 1180
+  },
+  {
+   "fecha": "2026-12-19",
+   "orden": "2",
+   "nombre": "Anuncio del lunes",
+   "eb": "El lunes en el feed",
+   "t": "Checklist para dejar tu casa protegida",
+   "it": 1,
+   "ic": "casa",
+   "icy": 1100
+  },
+  {
+   "fecha": "2026-12-22",
+   "orden": "1",
+   "nombre": "Encuesta mascotas",
+   "eb": "Seguro de mascotas",
+   "t": "¿Tu mascota se asusta con los fuegos artificiales?",
+   "tam": 80,
+   "hueco": "Encuesta aquí",
+   "hy": 1180
+  },
+  {
+   "fecha": "2026-12-22",
+   "orden": "2",
+   "nombre": "Anuncio de mañana",
+   "eb": "Mañana en el feed",
+   "t": "Cómo ayudar a tu mascota con los fuegos",
+   "it": 1,
+   "ic": "huella",
+   "icy": 1100
+  },
+  {
+   "fecha": "2026-12-24",
+   "orden": "1",
+   "nombre": "Feliz Nochebuena",
+   "eb": "24 de diciembre",
+   "t": "Feliz Nochebuena",
+   "it": 1,
+   "tam": 120,
+   "iso": 1,
+   "isoy": 980,
+   "luces": [
+    [
+     110,
+     420,
+     46,
+     0.9
+    ],
+    [
+     900,
+     360,
+     34,
+     0.8
+    ],
+    [
+     200,
+     760,
+     28,
+     0.7
+    ],
+    [
+     860,
+     820,
+     52,
+     0.9
+    ],
+    [
+     130,
+     1560,
+     40,
+     0.8
+    ],
+    [
+     920,
+     1520,
+     30,
+     0.7
+    ],
+    [
+     520,
+     330,
+     24,
+     0.6
+    ],
+    [
+     760,
+     600,
+     20,
+     0.6
+    ],
+    [
+     300,
+     560,
+     18,
+     0.6
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "orden": "2",
+   "nombre": "Gracias (si no tienen foto del árbol)",
+   "eb": "Gracias",
+   "t": "Gracias por confiarnos, por más de 30 años, lo que más quieren.",
+   "it": 1,
+   "tam": 84,
+   "ic": "arbol",
+   "icy": 1150,
+   "luces": [
+    [
+     110,
+     420,
+     46,
+     0.9
+    ],
+    [
+     900,
+     360,
+     34,
+     0.8
+    ],
+    [
+     200,
+     760,
+     28,
+     0.7
+    ],
+    [
+     860,
+     820,
+     52,
+     0.9
+    ],
+    [
+     130,
+     1560,
+     40,
+     0.8
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "orden": "4",
+   "nombre": "Caja de preguntas",
+   "eb": "Nochebuena",
+   "t": "¿Qué es lo que más agradeces este año?",
+   "tam": 84,
+   "hueco": "Caja de preguntas aquí",
+   "hy": 1180,
+   "luces": [
+    [
+     110,
+     420,
+     46,
+     0.9
+    ],
+    [
+     900,
+     360,
+     34,
+     0.8
+    ],
+    [
+     200,
+     760,
+     28,
+     0.7
+    ],
+    [
+     860,
+     820,
+     52,
+     0.9
+    ]
+   ]
+  },
+  {
+   "fecha": "2026-12-24",
+   "orden": "5",
+   "nombre": "Horario y mensaje",
+   "eb": "Horario de hoy",
+   "t": "Hoy atendemos hasta las 12:00 m.",
+   "tam": 84,
+   "s": "Si tienes un accidente: <b>809-573-6655</b>, a cualquier hora.<br><br><i style='font-family:G;font-size:48px;color:#fff'>Que esta Navidad llegue llena de paz y unión familiar.</i><br>De parte de todo el equipo de Clafemar",
+   "ts": 40,
+   "luces": [
+    [
+     110,
+     420,
+     46,
+     0.9
+    ],
+    [
+     900,
+     360,
+     34,
+     0.8
+    ],
+    [
+     200,
+     760,
+     28,
+     0.7
+    ],
+    [
+     860,
+     820,
+     52,
+     0.9
+    ],
+    [
+     130,
+     1560,
+     40,
+     0.8
+    ],
+    [
+     920,
+     1520,
+     30,
+     0.7
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:G;src:url(../../festivos/fuentes/EBGaramond-normal.woff2)}
+@font-face{font-family:G;src:url(../../festivos/fuentes/EBGaramond-italic.woff2);font-style:italic}
+@font-face{font-family:S;src:url(../../festivos/fuentes/SourceSans3-normal.woff2)}
+html,body{margin:0}
+.p{position:relative;overflow:hidden;font-family:S;box-sizing:border-box;color:#fff;
+ background:radial-gradient(110% 80% at 25% 15%,#0A4E80 0%,#023E6A 52%,#012B4A 100%)}
+.p.claro{background:#F3F6F8;color:#22303B}
+.f{width:1080px;height:1350px;padding:0 104px 190px;display:flex;flex-direction:column;justify-content:center}
+.h{width:1080px;height:1920px;padding:300px 96px 0}
+.arcw{position:absolute;overflow:hidden;opacity:.08;-webkit-mask-image:radial-gradient(18% 32% at 50% 100%,transparent 60%,#000 100%)}
+.arcw img{display:block;width:100%}
+.claro .arcw img{filter:brightness(0)} .claro .arcw{opacity:.06}
+.eb{font-size:27px;letter-spacing:7px;text-transform:uppercase;color:#8EABB9;display:flex;align-items:center;gap:18px}
+.claro .eb{color:#35658A}
+.eb svg{width:30px;height:30px}
+h1{font-family:G;font-weight:600;margin:30px 0 0;line-height:1.06;letter-spacing:-.5px}
+h1 i{font-weight:400}
+.bar{width:90px;height:4px;background:#8EABB9;margin:44px 0 40px;border-radius:2px}
+.sub{font-size:46px;line-height:1.3;color:#DCE6EC}
+.claro .sub{color:#44525E}
+.ic{position:absolute;color:#8EABB9}
+.claro .ic{color:#023E6A}
+.pie{position:absolute;left:104px;right:104px;bottom:86px;display:flex;justify-content:space-between;align-items:center;font-size:24px;letter-spacing:1px;color:#C6D5DC}
+.claro .pie{color:#5E7F94}
+.pie img{height:56px}
+.desliza{display:flex;align-items:center;gap:12px;font-size:26px;letter-spacing:3px;text-transform:uppercase}
+.num{font-family:G;font-size:180px;line-height:1;color:#8EABB9;font-weight:400}
+.claro .num{color:#8EABB9}
+.circ{width:270px;height:270px;border-radius:50%;border:3px solid rgba(142,171,185,.45);display:grid;place-items:center}
+.circ svg{width:140px;height:140px}
+.wa{display:inline-flex;align-items:center;gap:18px;margin-top:46px;padding:22px 34px;border-radius:60px;border:2px solid #8EABB9;font-size:36px;color:#fff}
+.wa svg{width:44px;height:44px}
+.cajah{position:absolute;left:96px;right:96px;border-radius:36px;border:3px dashed rgba(198,213,220,.0)}
+.dor{color:#D9B86A}
+.luz{position:absolute;border-radius:50%;filter:blur(1px)}
+</style></head><body><div id="root"></div>
+<script src="iconos.js"></script>
+<script>
+const L='../logos/';
+const arc=(f)=>f?`<div class="arcw" style="right:-300px;top:-40px;width:1000px;height:335px"><img src="${L}clafemar_isotipo_blanco.svg"></div>`
+  :`<div class="arcw" style="left:50%;margin-left:-560px;top:120px;width:1120px;height:375px"><img src="${L}clafemar_isotipo_blanco.svg"></div>`;
+const chispa=`<svg viewBox="0 0 40 40" fill="#8EABB9"><path d="M20 2l3 15 15 3-15 3-3 15-3-15L2 20l15-3z"/></svg>`;
+const waIco=`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"><path d="M32 8A23 23 0 0 0 12.3 42.8L9 55l12.5-3.3A23 23 0 1 0 32 8z"/><path fill="#fff" stroke="none" d="M24 20.5c.6-.6 1.6-.7 2.2 0l2.6 4.2c.5.8.3 1.6-.3 2.3l-1.3 1.3c1.3 3.1 3.9 5.7 7 7l1.3-1.3c.7-.6 1.5-.8 2.3-.3l4.2 2.6c.8.5.8 1.6 0 2.2l-1.8 1.8c-1.3 1.3-3.2 1.6-4.9 1-5.8-2.3-10.4-6.9-12.7-12.7-.6-1.7-.3-3.6 1-4.9z"/></svg>`;
+function pie(d,total){
+  const logo=`<img src="${L}clafemar_logo_sin_descriptor_${d.claro?'azul':'blanco'}.svg">`;
+  if(d.k==='portada') return `<div class="pie">${logo}<div class="desliza">Desliza <svg width="34" height="20" viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M0 10h31M23 2l8 8-8 8"/></svg></div></div>`;
+  return `<div class="pie">${logo}<div>${d.i}/${total}</div></div>`;
+}
+function feed(d,total){
+  let h='';
+  if(d.k==='portada'){
+    h=`${arc(1)}<div class="eb">${chispa}${d.eb}</div><h1 style="font-size:${(d.tam||100)+12}px">${d.t}</h1><div class="bar"></div><div class="sub" style="max-width:820px">${d.s||''}</div>
+    <div class="ic" style="right:96px;bottom:190px;width:240px;height:240px;opacity:.9">${icono(d.ic,null,3.6)}</div>`;
+  }else if(d.k==='punto'){
+    h=`${arc(1)}<div class="eb">${d.eb}</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:60px"><div class="num">${d.n}</div><div class="circ">${icono(d.ic,'#fff',4)}</div></div>
+    <h1 style="font-size:${(d.tam||80)+8}px;margin-top:60px">${d.t}</h1><div class="bar"></div><div class="sub">${d.s||''}</div>`;
+  }else if(d.k==='cierre'){
+    h=`${arc(0)}<div style="text-align:center"><div class="eb" style="justify-content:center">${chispa}${d.eb}${chispa}</div>
+    <h1 style="font-size:${(d.tam||96)+10}px;font-style:italic;font-weight:400">${d.t}</h1><div class="bar" style="margin:44px auto 40px"></div>
+    <div class="sub" style="max-width:800px;margin:0 auto">${d.s||''}</div>
+    <div class="wa">${waIco}809-573-6655</div></div>`;
+  }
+  return `<div class="p f${d.claro?' claro':''}">${h}${pie(d,total)}</div>`;
+}
+function historia(d){
+  // zona segura: arriba 250 px y abajo 340 px. "hueco" deja espacio para el sticker de Instagram.
+  let h=`${arc(0)}<div class="eb" style="justify-content:center">${chispa}${d.eb||'Fiestas tranquilas'}${chispa}</div>
+   <h1 style="text-align:center;font-size:${d.tam||92}px;${d.it?'font-style:italic;font-weight:400':''}">${d.t}</h1>`;
+  if(d.s) h+=`<div class="bar" style="margin:44px auto 40px"></div><div class="sub" style="text-align:center;font-size:${d.ts||44}px">${d.s}</div>`;
+  if(d.ic) h+=`<div class="ic" style="left:50%;margin-left:-110px;top:${d.icy||1180}px;width:220px;height:220px">${icono(d.ic,null,3.6)}</div>`;
+  // d.hueco: espacio libre para el sticker (sin texto visible)
+  if(d.wa) h+=`<div style="position:absolute;left:0;right:0;top:1160px;text-align:center"><div class="wa" style="font-size:44px;padding:26px 44px">${waIco}809-573-6655</div></div>`;
+  if(d.luces){for(const [x,y,r,o] of d.luces) h+=`<div class="luz" style="left:${x}px;top:${y}px;width:${r*3}px;height:${r*3}px;background:radial-gradient(circle,rgba(243,223,168,.95) 0%,rgba(217,184,106,.45) 22%,rgba(217,184,106,0) 62%);opacity:${o*.85}"></div>`;}
+  if(d.iso) h+=`<img src="${L}clafemar_isotipo_blanco.svg" style="position:absolute;left:50%;margin-left:-190px;top:${d.isoy||1000}px;width:380px">`;
+  h+=`<img src="${L}clafemar_logo_sin_descriptor_blanco.svg" style="position:absolute;left:50%;margin-left:-110px;bottom:360px;height:62px">`;
+  return `<div class="p h">${h}</div>`;
+}
+function render(d,total){document.getElementById('root').innerHTML=d.h?historia(d):feed(d,total);}
+</script></body></html>
