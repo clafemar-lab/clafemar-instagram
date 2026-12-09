@@ -8,9 +8,10 @@
    carrusel; "imagen" (una) publica una foto. "tipo": "historia" publica una
    historia (imagen) y "tipo": "reel" un reel ("video" y "portada"). Si hoy hay festivo, los
    programados del día no salen (el festivo tiene prioridad).
-3. Facebook: cada post se comparte también en la página de Facebook (salvo
-   "facebook": false). Si Facebook falla, Instagram no se ve afectado y se
-   reintenta en la siguiente ejecución del mismo día.
+3. Facebook: apagado por decisión de la marca (Facebook se alimenta
+   compartiendo desde Instagram). Con FACEBOOK_DIRECTO=si, cada post se
+   publica también en la página (salvo "facebook": false); si falla,
+   Instagram no se ve afectado y se reintenta en la siguiente ejecución.
 Registra lo publicado en publicados.json para no repetir nunca un post.
 
 Variables de entorno:
@@ -19,6 +20,7 @@ Variables de entorno:
   IMAGEN_BASE_URL dirección pública de la carpeta del repositorio
                   (p. ej. https://raw.githubusercontent.com/usuario/repo/main)
   GRAPH_VERSION   versión de la API de Meta (por defecto v26.0)
+  FACEBOOK_DIRECTO  (opcional) "si" para publicar también en la página de Facebook
   FB_PAGE_ID      (opcional) ID de la página de Facebook; si falta, se busca
                   la página vinculada a la cuenta de Instagram
 
@@ -32,6 +34,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 RAIZ = Path(__file__).resolve().parent.parent
+FACEBOOK_DIRECTO = os.environ.get("FACEBOOK_DIRECTO", "").strip().lower() in ("si", "sí", "1", "true")
 REGISTRO = RAIZ / "publicados.json"
 GRAPH = os.environ.get("GRAPH_BASE", "https://graph.facebook.com")
 VERSION = os.environ.get("GRAPH_VERSION", "v26.0")
@@ -219,7 +222,7 @@ def main():
     for p in posts:
         archivos = p.get("imagenes") or [p.get("portada") or p["imagen"]]
         urls = [f"{base}/{p['carpeta']}/{urllib.parse.quote(f)}" for f in archivos]
-        quiere_fb = p.get("facebook", True)
+        quiere_fb = FACEBOOK_DIRECTO and p.get("facebook", True)
         previo = next((r for r in registro if r["fecha"] == p["fecha"] and r["id"] == p["id"]), None)
         if previo and (not quiere_fb or previo.get("facebook") not in ("pendiente",) or a.simulacro):
             if previo.get("facebook") == "pendiente" and a.simulacro:
