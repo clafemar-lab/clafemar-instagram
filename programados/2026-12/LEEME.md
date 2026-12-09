@@ -47,4 +47,4 @@ node programados/campana/generar_reels.js   # reels (necesita ffmpeg)
 Los textos y diseños están en `programados/campana/` (piezas.json, reels.json, plantilla.html, reel.html).
 
 ## Calendario del celular
-Las historias a mano están en `manuales.json`. Al cambiarlo, GitHub regenera `calendario/clafemar_historias_a_mano.ics` y el iPhone suscrito se actualiza solo (avisos 1 hora y 5 minutos antes).
+Las historias a mano están en `manuales.json`. Al cambiarlo, GitHub regenera `calendario/clafemar_historias_a_mano.ics` y Google Calendar de clafemar@gmail.com, suscrito por URL, se actualiza solo (Google lo relee cada pocas horas). Los avisos de 1 hora y 5 minutos se configuran en las notificaciones del calendario «Clafemar · Historias a mano».
