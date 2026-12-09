@@ -27,6 +27,9 @@ h1 i{font-weight:400}
 .desliza{display:flex;align-items:center;gap:12px;font-size:26px;letter-spacing:3px;text-transform:uppercase}
 .num{font-family:G;font-size:180px;line-height:1;color:#8EABB9;font-weight:400}
 .claro .num{color:#8EABB9}
+.claro .wa{color:#023E6A}
+.claro h1{color:#023E6A}
+.claro .bar{background:#8EABB9}
 .circ{width:270px;height:270px;border-radius:50%;border:3px solid rgba(142,171,185,.45);display:grid;place-items:center}
 .circ svg{width:140px;height:140px}
 .wa{display:inline-flex;align-items:center;gap:18px;margin-top:46px;padding:22px 34px;border-radius:60px;border:2px solid #8EABB9;font-size:36px;color:#fff}
@@ -41,7 +44,7 @@ const L='../logos/';
 const arc=(f)=>f?`<div class="arcw" style="right:-300px;top:-40px;width:1000px;height:335px"><img src="${L}clafemar_isotipo_blanco.svg"></div>`
   :`<div class="arcw" style="left:50%;margin-left:-560px;top:120px;width:1120px;height:375px"><img src="${L}clafemar_isotipo_blanco.svg"></div>`;
 const chispa=`<svg viewBox="0 0 40 40" fill="#8EABB9"><path d="M20 2l3 15 15 3-15 3-3 15-3-15L2 20l15-3z"/></svg>`;
-const waIco=`<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"><path d="M32 8A23 23 0 0 0 12.3 42.8L9 55l12.5-3.3A23 23 0 1 0 32 8z"/><path fill="#fff" stroke="none" d="M24 20.5c.6-.6 1.6-.7 2.2 0l2.6 4.2c.5.8.3 1.6-.3 2.3l-1.3 1.3c1.3 3.1 3.9 5.7 7 7l1.3-1.3c.7-.6 1.5-.8 2.3-.3l4.2 2.6c.8.5.8 1.6 0 2.2l-1.8 1.8c-1.3 1.3-3.2 1.6-4.9 1-5.8-2.3-10.4-6.9-12.7-12.7-.6-1.7-.3-3.6 1-4.9z"/></svg>`;
+const waIco=`<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"><path d="M32 8A23 23 0 0 0 12.3 42.8L9 55l12.5-3.3A23 23 0 1 0 32 8z"/><path fill="currentColor" stroke="none" d="M24 20.5c.6-.6 1.6-.7 2.2 0l2.6 4.2c.5.8.3 1.6-.3 2.3l-1.3 1.3c1.3 3.1 3.9 5.7 7 7l1.3-1.3c.7-.6 1.5-.8 2.3-.3l4.2 2.6c.8.5.8 1.6 0 2.2l-1.8 1.8c-1.3 1.3-3.2 1.6-4.9 1-5.8-2.3-10.4-6.9-12.7-12.7-.6-1.7-.3-3.6 1-4.9z"/></svg>`;
 function pie(d,total){
   const logo=`<img src="${L}clafemar_logo_sin_descriptor_${d.claro?'azul':'blanco'}.svg">`;
   if(d.k==='portada') return `<div class="pie">${logo}<div class="desliza">Desliza <svg width="34" height="20" viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M0 10h31M23 2l8 8-8 8"/></svg></div></div>`;
@@ -54,7 +57,7 @@ function feed(d,total){
     <div class="ic" style="right:96px;bottom:190px;width:240px;height:240px;opacity:.9">${icono(d.ic,null,3.6)}</div>`;
   }else if(d.k==='punto'){
     h=`${arc(1)}<div class="eb">${d.eb}</div>
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:60px"><div class="num">${d.n}</div><div class="circ">${icono(d.ic,'#fff',4)}</div></div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:60px"><div class="num">${d.n}</div><div class="circ">${icono(d.ic,d.claro?'#023E6A':'#fff',4)}</div></div>
     <h1 style="font-size:${(d.tam||80)+8}px;margin-top:60px">${d.t}</h1><div class="bar"></div><div class="sub">${d.s||''}</div>`;
   }else if(d.k==='cierre'){
     h=`${arc(0)}<div style="text-align:center"><div class="eb" style="justify-content:center">${chispa}${d.eb}${chispa}</div>

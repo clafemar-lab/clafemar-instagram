@@ -5,6 +5,7 @@ on:
     - cron: "7 13 * * *"    # 9:07 a. m. hora de RD: festivos y programados de la mañana
     - cron: "37 16 * * *"   # 12:37 p. m. hora de RD: programados de mediodía (horario pico 12–3 p. m.)
     - cron: "7 23 * * *"    # 7:07 p. m. hora de RD: programados de la noche (horario pico 6–9 p. m.)
+    - cron: "7 1 * * *"     # 9:07 p. m. hora de RD: historias de cierre del día
   workflow_dispatch:
     inputs:
       fecha:

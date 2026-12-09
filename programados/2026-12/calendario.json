@@ -18,6 +18,37 @@
   "aprobado": false
  },
  {
+  "fecha": "2026-12-10",
+  "hora": "21:00",
+  "id": "historia-10-2",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-10_2_respuesta-del-quiz.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-11",
+  "hora": "12:30",
+  "id": "historia-11-1",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-11_1_apertura-detras-de-camara.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-13",
+  "hora": "19:00",
+  "id": "reel-antes-de-la-carretera",
+  "tipo": "reel",
+  "video": "reels/2026-12-13_reel-antes-de-la-carretera.mp4",
+  "portada": "reels/2026-12-13_reel-antes-de-la-carretera_portada.jpg",
+  "texto": "¿Vas al campo estas fiestas? 🚗 Antes de salir, dedica cinco minutos a tu póliza.\n\n1. Confirma que esté vigente.\n2. Guarda el número de asistencia de tu aseguradora.\n3. Conoce tu deducible: lo que pagas tú en caso de siniestro.\n\n¿No sabes dónde ver estos datos? Escríbenos y revisamos tu póliza juntos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeVehiculo #ManejaConCalma",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
   "fecha": "2026-12-14",
   "hora": "12:30",
   "id": "vida-en-simple",
@@ -30,6 +61,36 @@
    "2026-12-14_vida-en-simple_5.jpg"
   ],
   "texto": "Seguro de vida: te lo explicamos en simple 🤝\n\nEs un respaldo económico para las personas que dependen de ti: hijos, pareja o padres.\n\n¿Cuánto asegurar? Depende de tus gastos, tus deudas y las metas de tu familia, como los estudios de tus hijos. No hay una cifra igual para todos.\n\nEn estas fechas pensamos en quienes más queremos. Si quieres saber qué opción se ajusta a ti, escríbenos por mensaje directo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeVida",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-15",
+  "hora": "12:30",
+  "id": "historia-15-1",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-15_1_portada-de-respuestas.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "id": "historia-16-2",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-16_2_respuesta.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-16",
+  "hora": "19:00",
+  "id": "historia-16-3",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-16_3_anuncio-de-manana.jpg",
+  "texto": "",
   "facebook": true,
   "aprobado": false
  },
@@ -50,6 +111,27 @@
   "aprobado": false
  },
  {
+  "fecha": "2026-12-19",
+  "hora": "12:30",
+  "id": "historia-19-2",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-19_2_anuncio-del-lunes.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-20",
+  "hora": "19:00",
+  "id": "reel-accidente-4-pasos",
+  "tipo": "reel",
+  "video": "reels/2026-12-20_reel-accidente-4-pasos.mp4",
+  "portada": "reels/2026-12-20_reel-accidente-4-pasos_portada.jpg",
+  "texto": "Si tienes un accidente de tránsito, estos cuatro pasos te ayudan a mantener la calma 🚗\n\n1. Si hay heridos, llama al 911.\n2. Llama a la asistencia de tu póliza: el número está en tu carnet.\n3. Toma fotos de los vehículos, las placas y el lugar.\n4. Escríbenos o llámanos al 809-573-6655, a cualquier hora.\n\nGuárdalo y compártelo con quien maneja en tu familia 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeVehiculo #ManejaConCalma",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
   "fecha": "2026-12-21",
   "hora": "12:30",
   "id": "hogar-vacaciones",
@@ -66,6 +148,16 @@
   "aprobado": false
  },
  {
+  "fecha": "2026-12-22",
+  "hora": "12:30",
+  "id": "historia-22-2",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-22_2_anuncio-de-manana.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
   "fecha": "2026-12-23",
   "hora": "12:30",
   "id": "mascotas-fuegos",
@@ -78,6 +170,36 @@
    "2026-12-23_mascotas-fuegos_5.jpg"
   ],
   "texto": "¿Tu mascota se asusta con los fuegos artificiales? 🐾 Así puedes ayudarla estas fiestas:\n\n• Prepárale un espacio tranquilo y cerrado dentro de casa.\n• Ponle un collar con placa de identificación.\n• No la dejes sola en el patio durante los fuegos.\n• Si es muy nerviosa, consulta a tu veterinario con tiempo.\n\nUn seguro de mascotas puede ayudarte con los gastos veterinarios, según tu póliza. Escríbenos si quieres conocer las opciones 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #SeguroDeMascotas",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "id": "historia-24-1",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-24_1_feliz-nochebuena.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "id": "historia-24-2",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-24_2_gracias-si-no-tienen-foto-del-arbol.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "09:00",
+  "id": "historia-24-5",
+  "tipo": "historia",
+  "imagen": "historias/2026-12-24_5_horario-y-mensaje.jpg",
+  "texto": "",
   "facebook": true,
   "aprobado": false
  }

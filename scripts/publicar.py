@@ -5,7 +5,8 @@
 2. Programados: programados/<año-mes>/calendario.json, solo los que tienen
    "aprobado": true. Cada uno puede llevar "hora" (HH:MM, hora de RD): sale en
    la primera ejecución a partir de esa hora. "imagenes" (lista) publica un
-   carrusel; "imagen" (una) publica una foto. Si hoy hay festivo, los
+   carrusel; "imagen" (una) publica una foto. "tipo": "historia" publica una
+   historia (imagen) y "tipo": "reel" un reel ("video" y "portada"). Si hoy hay festivo, los
    programados del día no salen (el festivo tiene prioridad).
 3. Facebook: cada post se comparte también en la página de Facebook (salvo
    "facebook": false). Si Facebook falla, Instagram no se ve afectado y se
@@ -104,8 +105,21 @@ def posts_del_dia(hoy, ahora=None):
     return listos
 
 
-def esperar(cont, token):
-    for _ in range(30):  # hasta ~5 minutos
+def subir_binario(url, ruta_local, token, extra=None):
+    """Sube un archivo a los servidores de carga de Meta (rupload)."""
+    datos = Path(ruta_local).read_bytes()
+    cab = {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(datos))}
+    cab.update(extra or {})
+    req = urllib.request.Request(url, data=datos, method="POST", headers=cab)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise ErrorMeta(f"Error al subir el video ({e.code}): {e.read().decode(errors='replace')}")
+
+
+def esperar(cont, token, intentos=30):
+    for _ in range(intentos):  # 10 s cada intento
         estado = api("GET", cont, fields="status_code", access_token=token).get("status_code")
         if estado == "FINISHED":
             return
@@ -115,8 +129,19 @@ def esperar(cont, token):
     raise SystemExit("Meta tardó demasiado en procesar el contenido.")
 
 
-def publicar_instagram(urls, texto, token, ig):
-    if len(urls) == 1:
+def publicar_instagram(urls, texto, token, ig, p=None):
+    tipo = (p or {}).get("tipo")
+    if tipo == "historia":
+        cont = api("POST", f"{ig}/media", media_type="STORIES", image_url=urls[0], access_token=token)["id"]
+    elif tipo == "reel":
+        r = api("POST", f"{ig}/media", media_type="REELS", upload_type="resumable", caption=texto,
+                cover_url=urls[0], share_to_feed="true", access_token=token)
+        subir_binario(r["uri"], RAIZ / p["carpeta"] / p["video"], token)
+        cont = r["id"]
+        esperar(cont, token, intentos=60)
+        media = api("POST", f"{ig}/media_publish", creation_id=cont, access_token=token)["id"]
+        return media, api("GET", media, fields="permalink", access_token=token).get("permalink", "")
+    elif len(urls) == 1:
         cont = api("POST", f"{ig}/media", image_url=urls[0], caption=texto, access_token=token)["id"]
     else:
         hijos = []
@@ -150,8 +175,19 @@ def pagina_facebook(token, ig):
     return _PAGINA["id"], _PAGINA["token"]
 
 
-def publicar_facebook(urls, texto, token, ig):
+def publicar_facebook(urls, texto, token, ig, p=None):
     pid, ptoken = pagina_facebook(token, ig)
+    tipo = (p or {}).get("tipo")
+    if tipo == "historia":
+        foto = api("POST", f"{pid}/photos", url=urls[0], published="false", access_token=ptoken)["id"]
+        r = api("POST", f"{pid}/photo_stories", photo_id=foto, access_token=ptoken)
+        return r.get("post_id") or foto
+    if tipo == "reel":
+        vid = api("POST", f"{pid}/video_reels", upload_phase="start", access_token=ptoken)["video_id"]
+        subir_binario(f"https://rupload.facebook.com/video-upload/{VERSION}/{vid}", RAIZ / p["carpeta"] / p["video"], ptoken)
+        api("POST", f"{pid}/video_reels", upload_phase="finish", video_id=vid, video_state="PUBLISHED",
+            description=texto, access_token=ptoken)
+        return vid
     if len(urls) == 1:
         r = api("POST", f"{pid}/photos", url=urls[0], message=texto, access_token=ptoken)
         return r.get("post_id") or r["id"]
@@ -181,7 +217,7 @@ def main():
         REGISTRO.write_text(json.dumps(registro, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     for p in posts:
-        archivos = p.get("imagenes") or [p["imagen"]]
+        archivos = p.get("imagenes") or [p.get("portada") or p["imagen"]]
         urls = [f"{base}/{p['carpeta']}/{urllib.parse.quote(f)}" for f in archivos]
         quiere_fb = p.get("facebook", True)
         previo = next((r for r in registro if r["fecha"] == p["fecha"] and r["id"] == p["id"]), None)
@@ -192,7 +228,10 @@ def main():
                 print(f"{hoy}: «{p['id']}» ya fue publicado. Se omite.")
             continue
 
-        print(f"{hoy}: {p['origen']} «{p['id']}» ({len(urls)} {'imágenes' if len(urls) > 1 else 'imagen'})")
+        clase = {"historia": "historia", "reel": "reel"}.get(p.get("tipo"), f"{len(urls)} {'imágenes' if len(urls) > 1 else 'imagen'}")
+        print(f"{hoy}: {p['origen']} «{p['id']}» ({clase})")
+        if p.get("video"):
+            print(f"  video: {p['carpeta']}/{p['video']}")
         for u in urls:
             print(f"  imagen: {u}")
         print("  texto:\n" + "\n".join("    " + l for l in p["texto"].splitlines()))
@@ -211,7 +250,7 @@ def main():
 
         if previo is None:
             try:
-                media, enlace = publicar_instagram(urls, p["texto"], token, ig)
+                media, enlace = publicar_instagram(urls, p["texto"], token, ig, p)
             except ErrorMeta as e:
                 raise SystemExit(str(e))
             previo = {"fecha": p["fecha"], "id": p["id"], "media_id": media, "enlace": enlace,
@@ -222,7 +261,7 @@ def main():
 
         if quiere_fb:
             try:
-                previo["facebook"] = publicar_facebook(urls, p["texto"], token, ig)
+                previo["facebook"] = publicar_facebook(urls, p["texto"], token, ig, p)
                 print(f"  Facebook: publicado ({previo['facebook']})")
             except ErrorMeta as e:
                 previo["facebook"] = "pendiente"
