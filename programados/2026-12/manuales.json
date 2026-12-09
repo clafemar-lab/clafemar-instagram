@@ -1,0 +1,93 @@
+{
+ "guia": "https://claude.ai/artifact/D5X8CWtLgNBj5kguCj7Etf",
+ "manuales": [
+  {
+   "id": "2026-12-09-1",
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "titulo": "#1 Encuesta de viaje",
+   "instrucciones": "Primero comparte el reel del relanzamiento con «Gracias por recibir nuestra nueva imagen». Luego sube la #1 con la encuesta: Dentro de RD / Fuera del país / Me quedo en casa.",
+   "imagen": "historias/2026-12-09_1_encuesta-de-viaje.jpg"
+  },
+  {
+   "id": "2026-12-10-2",
+   "fecha": "2026-12-10",
+   "hora": "19:30",
+   "titulo": "#2 Quiz tarjeta y seguro de viaje",
+   "instrucciones": "Comparte en historia el carrusel de las 7:07 p. m. Luego sube la #2 con el quiz Sí / No / No sé y marca «Sí» como correcta. A las 9:07 p. m. sale sola la respuesta.",
+   "imagen": "historias/2026-12-10_1_quiz.jpg"
+  },
+  {
+   "id": "2026-12-11-5",
+   "fecha": "2026-12-11",
+   "hora": "12:30",
+   "titulo": "#5 Oficina y enlace a WhatsApp",
+   "instrucciones": "Sube 2 o 3 fotos o un video corto de la oficina, sin rostros. Cierra con la #5 y el sticker de enlace wa.me/18095736655, texto «Cotiza tu seguro de viaje».",
+   "imagen": "historias/2026-12-11_2_cierre-con-enlace-a-whatsapp.jpg"
+  },
+  {
+   "id": "2026-12-12-7",
+   "fecha": "2026-12-12",
+   "hora": "10:00",
+   "titulo": "#7 Caja de preguntas (vehículo)",
+   "instrucciones": "Sube la #7 con la caja de preguntas. Las respuestas se publican el martes 15.",
+   "imagen": "historias/2026-12-12_1_caja-de-preguntas.jpg"
+  },
+  {
+   "id": "2026-12-15-10",
+   "fecha": "2026-12-15",
+   "hora": "13:00",
+   "titulo": "#10 Respuestas a la caja de preguntas",
+   "instrucciones": "La portada sale sola a las 12:37 p. m. Después, por cada pregunta: Compartir respuesta, fondo #10 y la respuesta encima. Sin prometer coberturas ni precios.",
+   "imagen": "historias/2026-12-15_2_fondo-para-cada-respuesta.jpg"
+  },
+  {
+   "id": "2026-12-15-11",
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "titulo": "#11 Encuesta de vida",
+   "instrucciones": "Sube la #11 con la encuesta Sí / No / No estoy seguro.",
+   "imagen": "historias/2026-12-15_3_encuesta-de-vida.jpg"
+  },
+  {
+   "id": "2026-12-16-13",
+   "fecha": "2026-12-16",
+   "hora": "12:30",
+   "titulo": "#13 Mito o realidad",
+   "instrucciones": "Sube la #13 con el quiz Mito / Realidad y marca «Mito» como correcta. A las 7:07 p. m. salen solas la respuesta y el anuncio.",
+   "imagen": "historias/2026-12-16_1_mito-o-realidad.jpg"
+  },
+  {
+   "id": "2026-12-18-17",
+   "fecha": "2026-12-18",
+   "hora": "12:30",
+   "titulo": "#17 Compartir carrusel diáspora",
+   "instrucciones": "Comparte el carrusel del jueves 17 con «¿Conoces a alguien que viene a RD estas fiestas? Envíaselo». Luego sube la #17 con el enlace a WhatsApp.",
+   "imagen": "historias/2026-12-18_1_compartir-el-carrusel.jpg"
+  },
+  {
+   "id": "2026-12-19-18",
+   "fecha": "2026-12-19",
+   "hora": "10:00",
+   "titulo": "#18 Encuesta casa sola",
+   "instrucciones": "Sube la #18 con la encuesta Sí / No. A las 12:37 p. m. sale solo el anuncio del lunes.",
+   "imagen": "historias/2026-12-19_1_encuesta-casa-sola.jpg"
+  },
+  {
+   "id": "2026-12-22-22",
+   "fecha": "2026-12-22",
+   "hora": "10:00",
+   "titulo": "#22 Encuesta mascotas",
+   "instrucciones": "Sube la #22 con la encuesta Mucho / Un poco / Nada. A las 12:37 p. m. sale solo el anuncio de mañana.",
+   "imagen": "historias/2026-12-22_1_encuesta-mascotas.jpg"
+  },
+  {
+   "id": "2026-12-24-25",
+   "fecha": "2026-12-24",
+   "hora": "11:00",
+   "titulo": "#25 Brindis y caja de preguntas",
+   "instrucciones": "A las 9:07 a. m. salen solas 3 historias. Sube un video corto brindando junto al árbol, sin rostros, y cierra con la #25 y la caja de preguntas.",
+   "imagen": "historias/2026-12-24_4_caja-de-preguntas.jpg"
+  }
+ ]
+}

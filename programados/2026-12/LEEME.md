@@ -45,3 +45,6 @@ node programados/campana/generar.js         # carruseles, historias y calendario
 node programados/campana/generar_reels.js   # reels (necesita ffmpeg)
 ```
 Los textos y diseños están en `programados/campana/` (piezas.json, reels.json, plantilla.html, reel.html).
+
+## Calendario del celular
+Las historias a mano están en `manuales.json`. Al cambiarlo, GitHub regenera `calendario/clafemar_historias_a_mano.ics` y el iPhone suscrito se actualiza solo (avisos 1 hora y 5 minutos antes).
