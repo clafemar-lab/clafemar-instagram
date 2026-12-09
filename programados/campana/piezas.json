@@ -247,7 +247,8 @@
    "hueco": "Encuesta aquí",
    "hy": 1120,
    "ic": null,
-   "auto": false
+   "auto": false,
+   "hora_manual": "19:30"
   },
   {
    "fecha": "2026-12-10",
@@ -257,7 +258,8 @@
    "tam": 80,
    "hueco": "Quiz aquí",
    "hy": 1150,
-   "auto": false
+   "auto": false,
+   "hora_manual": "19:30"
   },
   {
    "fecha": "2026-12-10",
@@ -273,74 +275,6 @@
   },
   {
    "fecha": "2026-12-11",
-   "orden": "1",
-   "nombre": "Apertura detrás de cámara",
-   "eb": "Detrás de cámara",
-   "t": "Así se vive la Navidad en Clafemar",
-   "it": 1,
-   "ic": "arbol",
-   "icy": 1060,
-   "luces": [
-    [
-     110,
-     420,
-     46,
-     0.9
-    ],
-    [
-     900,
-     360,
-     34,
-     0.8
-    ],
-    [
-     200,
-     760,
-     28,
-     0.7
-    ],
-    [
-     860,
-     820,
-     52,
-     0.9
-    ],
-    [
-     130,
-     1560,
-     40,
-     0.8
-    ],
-    [
-     920,
-     1520,
-     30,
-     0.7
-    ],
-    [
-     520,
-     330,
-     24,
-     0.6
-    ],
-    [
-     760,
-     600,
-     20,
-     0.6
-    ],
-    [
-     300,
-     560,
-     18,
-     0.6
-    ]
-   ],
-   "auto": true,
-   "hora": "12:30"
-  },
-  {
-   "fecha": "2026-12-11",
    "orden": "2",
    "nombre": "Cierre con enlace a WhatsApp",
    "eb": "Seguro de viaje",
@@ -348,7 +282,8 @@
    "s": "Cotiza tu seguro de viaje por WhatsApp",
    "hueco": "Sticker de enlace aquí",
    "hy": 1180,
-   "auto": false
+   "auto": false,
+   "hora_manual": "12:30"
   },
   {
    "fecha": "2026-12-12",
@@ -359,7 +294,8 @@
    "tam": 80,
    "hueco": "Caja de preguntas aquí",
    "hy": 1150,
-   "auto": false
+   "auto": false,
+   "hora_manual": "10:00"
   },
   {
    "fecha": "2026-12-15",
@@ -381,7 +317,8 @@
    "s": "",
    "hueco": "Pegue aquí la pregunta y escriba la respuesta",
    "hy": 800,
-   "auto": false
+   "auto": false,
+   "hora_manual": "13:00"
   },
   {
    "fecha": "2026-12-15",
@@ -391,7 +328,8 @@
    "t": "¿Tienes seguro de vida?",
    "hueco": "Encuesta aquí",
    "hy": 1120,
-   "auto": false
+   "auto": false,
+   "hora_manual": "19:30"
   },
   {
    "fecha": "2026-12-16",
@@ -403,7 +341,8 @@
    "tam": 80,
    "hueco": "Quiz aquí",
    "hy": 1200,
-   "auto": false
+   "auto": false,
+   "hora_manual": "12:30"
   },
   {
    "fecha": "2026-12-16",
@@ -439,7 +378,8 @@
    "tam": 80,
    "hueco": "Sticker de enlace aquí",
    "hy": 1180,
-   "auto": false
+   "auto": false,
+   "hora_manual": "12:30"
   },
   {
    "fecha": "2026-12-19",
@@ -450,7 +390,8 @@
    "tam": 78,
    "hueco": "Encuesta aquí",
    "hy": 1180,
-   "auto": false
+   "auto": false,
+   "hora_manual": "10:00"
   },
   {
    "fecha": "2026-12-19",
@@ -473,7 +414,8 @@
    "tam": 80,
    "hueco": "Encuesta aquí",
    "hy": 1180,
-   "auto": false
+   "auto": false,
+   "hora_manual": "10:00"
   },
   {
    "fecha": "2026-12-22",
@@ -636,7 +578,8 @@
      0.9
     ]
    ],
-   "auto": false
+   "auto": false,
+   "hora_manual": "11:00"
   },
   {
    "fecha": "2026-12-24",

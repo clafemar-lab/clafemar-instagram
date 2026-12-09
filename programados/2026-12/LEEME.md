@@ -7,7 +7,6 @@ Sale solo a la hora indicada **cuando tiene `"aprobado": true`** en `calendario.
 |---|---|---|
 | Jue 10 | 7:07 p. m. | Carrusel · 5 coberturas del seguro de viaje (azul) |
 | Jue 10 | 9:07 p. m. | Historia · respuesta del quiz |
-| Vie 11 | 12:37 p. m. | Historia · apertura «Así se vive la Navidad en Clafemar» |
 | Dom 13 | 7:07 p. m. | Reel · Antes de salir a la carretera |
 | Lun 14 | 12:37 p. m. | Carrusel · Seguro de vida explicado en simple (azul) |
 | Mar 15 | 12:37 p. m. | Historia · portada «Tus preguntas, nuestras respuestas» |
@@ -22,20 +21,21 @@ Sale solo a la hora indicada **cuando tiene `"aprobado": true`** en `calendario.
 | Vie 25 | 9:07 a. m. | Navidad (festivo, ya programado) |
 
 ## A mano desde el celular (solo las historias con sticker)
-Las encuestas, los quiz, las cajas de preguntas y los stickers de enlace solo existen en la app. Publíquelas **antes** de la hora de la historia automática que les responde.
+Las encuestas, los quiz, las cajas de preguntas y los stickers de enlace solo existen en la app. Hora sugerida (hora de RD) y la historia automática que les sigue:
 
-| Fecha | Historia | Sticker |
-|---|---|---|
-| Mié 9 | Compartir el reel del relanzamiento · `encuesta-de-viaje` | Encuesta: Dentro de RD / Fuera del país / Me quedo en casa |
-| Jue 10 | Compartir el carrusel · `quiz` (antes de las 9 p. m.) | Quiz: Sí / No / No sé |
-| Vie 11 | Fotos o video de la oficina, sin rostros · `cierre-con-enlace-a-whatsapp` | Enlace: wa.me/18095736655 «Cotiza tu seguro de viaje» |
-| Sáb 12 | `caja-de-preguntas` | Preguntas |
-| Mar 15 | `fondo-para-cada-respuesta` (una por pregunta) · `encuesta-de-vida` | Encuesta: Sí / No / No estoy seguro |
-| Mié 16 | `mito-o-realidad` (antes de las 7 p. m.) | Quiz: Mito / Realidad (correcta: Mito) |
-| Vie 18 | Compartir el carrusel del 17 · `compartir-el-carrusel` | Enlace a WhatsApp |
-| Sáb 19 | `encuesta-casa-sola` | Encuesta: Sí / No |
-| Mar 22 | `encuesta-mascotas` | Encuesta: Mucho / Un poco / Nada |
-| Jue 24 | Video brindando, sin rostros · `caja-de-preguntas` | Preguntas |
+| Fecha | Hora sugerida | Historia | Sticker | Después sale sola |
+|---|---|---|---|---|
+| Mié 9 | 7:30 p. m. | Compartir el reel del relanzamiento · `encuesta-de-viaje` | Encuesta: Dentro de RD / Fuera del país / Me quedo en casa | — |
+| Jue 10 | 7:30 p. m. | Compartir el carrusel de las 7:07 · `quiz` | Quiz: Sí / No / No sé | Respuesta del quiz, 9:07 p. m. |
+| Vie 11 | 12:30 p. m. | Fotos o video de la oficina, sin rostros · `cierre-con-enlace-a-whatsapp` | Enlace: wa.me/18095736655 «Cotiza tu seguro de viaje» | — |
+| Sáb 12 | 10:00 a. m. | `caja-de-preguntas` (recoge preguntas hasta el lunes) | Preguntas | — |
+| Mar 15 | 1:00 p. m. | `fondo-para-cada-respuesta` (una por pregunta), después de la portada de las 12:37 | — | — |
+| Mar 15 | 7:30 p. m. | `encuesta-de-vida` | Encuesta: Sí / No / No estoy seguro | — |
+| Mié 16 | 12:30 p. m. | `mito-o-realidad` | Quiz: Mito / Realidad (correcta: Mito) | Respuesta + anuncio de mañana, 7:07 p. m. |
+| Vie 18 | 12:30 p. m. | Compartir el carrusel del 17 · `compartir-el-carrusel` | Enlace a WhatsApp | — |
+| Sáb 19 | 10:00 a. m. | `encuesta-casa-sola` | Encuesta: Sí / No | Anuncio del lunes, 12:37 p. m. |
+| Mar 22 | 10:00 a. m. | `encuesta-mascotas` | Encuesta: Mucho / Un poco / Nada | Anuncio de mañana, 12:37 p. m. |
+| Jue 24 | 11:00 a. m. | Video brindando, sin rostros · `caja-de-preguntas`, después de las 3 historias de las 9:07 | Preguntas | — |
 
 Las historias automáticas se publican también en Facebook. Para las manuales: en Instagram, **Configuración → Compartir en otras apps → Facebook → Compartir historias automáticamente**.
 
