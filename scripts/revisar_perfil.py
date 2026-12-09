@@ -36,6 +36,12 @@ def main():
         for k in ("media_url", "thumbnail_url"):
             if token in (m.get(k) or ""):
                 m.pop(k)
+    try:
+        paginas = get(f"{GRAPH}/{VERSION}/me/accounts", {"fields": "name,link,username", "access_token": token})
+        for pg in paginas.get("data", []):
+            print(f"PAGINA FACEBOOK: {pg.get('name')} | {pg.get('link')} | {pg.get('username')}")
+    except Exception as e:
+        print(f"PAGINA FACEBOOK: no disponible ({type(e).__name__})")
     print("PERFIL")
     for k in ("username", "name", "biography", "website", "media_count", "followers_count", "follows_count"):
         print(f"  {k}: {perfil.get(k)}")
