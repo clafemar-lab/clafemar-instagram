@@ -1,6 +1,6 @@
 # Campaña «Fiestas tranquilas» · 9 al 25 de diciembre de 2026
 
-## Automático (Instagram + Facebook)
+## Automático (Instagram)
 Sale solo a la hora indicada **cuando tiene `"aprobado": true`** en `calendario.json`. GitHub revisa a las 9:07 a. m., 12:37 p. m., 7:07 p. m. y 9:07 p. m. (hora de RD).
 
 | Fecha | Hora | Pieza |
@@ -37,7 +37,7 @@ Las encuestas, los quiz, las cajas de preguntas y los stickers de enlace solo ex
 | Mar 22 | 10:00 a. m. | `encuesta-mascotas` | Encuesta: Mucho / Un poco / Nada | Anuncio de mañana, 12:37 p. m. |
 | Jue 24 | 11:00 a. m. | Video brindando, sin rostros · `caja-de-preguntas`, después de las 3 historias de las 9:07 | Preguntas | — |
 
-Las historias automáticas se publican también en Facebook. Para las manuales: en Instagram, **Configuración → Compartir en otras apps → Facebook → Compartir historias automáticamente**.
+Facebook se alimenta compartiendo desde Instagram (Centro de cuentas → Compartir entre perfiles → Publicaciones, Historias y Reels). GitHub no publica directo en Facebook (`FACEBOOK_DIRECTO` apagado). Los reels salen sin audio.
 
 ## Regenerar las piezas
 ```
