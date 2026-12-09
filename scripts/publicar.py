@@ -192,7 +192,7 @@ def main():
                 print(f"{hoy}: «{p['id']}» ya fue publicado. Se omite.")
             continue
 
-        print(f"{hoy}: {p['origen']} «{p['id']}» ({len(urls)} imagen{'es' if len(urls) > 1 else ''})")
+        print(f"{hoy}: {p['origen']} «{p['id']}» ({len(urls)} {'imágenes' if len(urls) > 1 else 'imagen'})")
         for u in urls:
             print(f"  imagen: {u}")
         print("  texto:\n" + "\n".join("    " + l for l in p["texto"].splitlines()))
