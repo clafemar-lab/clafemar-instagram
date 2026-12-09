@@ -37,6 +37,11 @@ def main():
             if token in (m.get(k) or ""):
                 m.pop(k)
     try:
+        perms = get(f"{GRAPH}/{VERSION}/me/permissions", {"access_token": token})
+        print("PERMISOS: " + ", ".join(f"{x['permission']}={x['status']}" for x in perms.get("data", [])))
+    except Exception as e:
+        print(f"PERMISOS: no disponible ({type(e).__name__})")
+    try:
         paginas = get(f"{GRAPH}/{VERSION}/me/accounts", {"fields": "name,link,username", "access_token": token})
         for pg in paginas.get("data", []):
             print(f"PAGINA FACEBOOK: {pg.get('name')} | {pg.get('link')} | {pg.get('username')}")
