@@ -1,0 +1,289 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Clafemar//Historias manuales//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clafemar · Historias a mano
+X-WR-TIMEZONE:America/Santo_Domingo
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-09-0@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261209T233000Z
+DTEND:20261209T234500Z
+SUMMARY:Instagram · #1 Encuesta de viaje
+DESCRIPTION:Primero comparte el reel del relanzamiento con «Gracias por 
+ recibir nuestra nueva imagen». Luego sube la #1 con la encuesta: Dentro 
+ de RD / Fuera del país / Me quedo en casa.\n\nImagen: https://raw.github
+ usercontent.com/clafemar-lab/clafemar-instagram/main/programados/2026-12/
+ historias/2026-12-09_1_encuesta-de-viaje.jpg\nGuía: https://claude.ai/ar
+ tifact/D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-09_1_encuesta-de-viaje.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #1 Encuesta de viaje
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #1 Encuesta de viaje
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-10-1@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261210T233000Z
+DTEND:20261210T234500Z
+SUMMARY:Instagram · #2 Quiz tarjeta y seguro de viaje
+DESCRIPTION:Comparte en historia el carrusel de las 7:07 p. m. Luego sube
+  la #2 con el quiz Sí / No / No sé y marca «Sí» como correcta. A las
+  9:07 p. m. sale sola la respuesta.\n\nImagen: https://raw.githubusercont
+ ent.com/clafemar-lab/clafemar-instagram/main/programados/2026-12/historia
+ s/2026-12-10_1_quiz.jpg\nGuía: https://claude.ai/artifact/D5X8CWtLgNBj5k
+ guCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-10_1_quiz.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #2 Quiz tarjeta y seguro de viaje
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #2 Quiz tarjeta y seguro de viaje
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-11-2@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261211T163000Z
+DTEND:20261211T164500Z
+SUMMARY:Instagram · #5 Oficina y enlace a WhatsApp
+DESCRIPTION:Sube 2 o 3 fotos o un video corto de la oficina\, sin rostros
+ . Cierra con la #5 y el sticker de enlace wa.me/18095736655\, texto «Cot
+ iza tu seguro de viaje».\n\nImagen: https://raw.githubusercontent.com/cl
+ afemar-lab/clafemar-instagram/main/programados/2026-12/historias/2026-12-
+ 11_2_cierre-con-enlace-a-whatsapp.jpg\nGuía: https://claude.ai/artifact/
+ D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-11_2_cierre-con-enlace-a-whatsapp
+ .jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #5 Oficina y enlace a WhatsApp
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #5 Oficina y enlace a WhatsApp
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-12-3@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261212T140000Z
+DTEND:20261212T141500Z
+SUMMARY:Instagram · #7 Caja de preguntas (vehículo)
+DESCRIPTION:Sube la #7 con la caja de preguntas. Las respuestas se public
+ an el martes 15.\n\nImagen: https://raw.githubusercontent.com/clafemar-la
+ b/clafemar-instagram/main/programados/2026-12/historias/2026-12-12_1_caja
+ -de-preguntas.jpg\nGuía: https://claude.ai/artifact/D5X8CWtLgNBj5kguCj7E
+ tf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-12_1_caja-de-preguntas.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #7 Caja de preguntas (vehículo)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #7 Caja de preguntas (vehículo)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-15-4@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261215T170000Z
+DTEND:20261215T171500Z
+SUMMARY:Instagram · #10 Respuestas a la caja de preguntas
+DESCRIPTION:La portada sale sola a las 12:37 p. m. Después\, por cada pr
+ egunta: Compartir respuesta\, fondo #10 y la respuesta encima. Sin promet
+ er coberturas ni precios.\n\nImagen: https://raw.githubusercontent.com/cl
+ afemar-lab/clafemar-instagram/main/programados/2026-12/historias/2026-12-
+ 15_2_fondo-para-cada-respuesta.jpg\nGuía: https://claude.ai/artifact/D5X
+ 8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-15_2_fondo-para-cada-respuesta.jp
+ g
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #10 Respuestas a la caja de preguntas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #10 Respuestas a la caja de preguntas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-15-5@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261215T233000Z
+DTEND:20261215T234500Z
+SUMMARY:Instagram · #11 Encuesta de vida
+DESCRIPTION:Sube la #11 con la encuesta Sí / No / No estoy seguro.\n\nIm
+ agen: https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/m
+ ain/programados/2026-12/historias/2026-12-15_3_encuesta-de-vida.jpg\nGuí
+ a: https://claude.ai/artifact/D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-15_3_encuesta-de-vida.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #11 Encuesta de vida
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #11 Encuesta de vida
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-16-6@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261216T163000Z
+DTEND:20261216T164500Z
+SUMMARY:Instagram · #13 Mito o realidad
+DESCRIPTION:Sube la #13 con el quiz Mito / Realidad y marca «Mito» como
+  correcta. A las 7:07 p. m. salen solas la respuesta y el anuncio.\n\nIma
+ gen: https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/ma
+ in/programados/2026-12/historias/2026-12-16_1_mito-o-realidad.jpg\nGuía:
+  https://claude.ai/artifact/D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-16_1_mito-o-realidad.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #13 Mito o realidad
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #13 Mito o realidad
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-18-7@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261218T163000Z
+DTEND:20261218T164500Z
+SUMMARY:Instagram · #17 Compartir carrusel diáspora
+DESCRIPTION:Comparte el carrusel del jueves 17 con «¿Conoces a alguien 
+ que viene a RD estas fiestas? Envíaselo». Luego sube la #17 con el enla
+ ce a WhatsApp.\n\nImagen: https://raw.githubusercontent.com/clafemar-lab/
+ clafemar-instagram/main/programados/2026-12/historias/2026-12-18_1_compar
+ tir-el-carrusel.jpg\nGuía: https://claude.ai/artifact/D5X8CWtLgNBj5kguCj
+ 7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-18_1_compartir-el-carrusel.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #17 Compartir carrusel diáspora
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #17 Compartir carrusel diáspora
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-19-8@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261219T140000Z
+DTEND:20261219T141500Z
+SUMMARY:Instagram · #18 Encuesta casa sola
+DESCRIPTION:Sube la #18 con la encuesta Sí / No. A las 12:37 p. m. sale 
+ solo el anuncio del lunes.\n\nImagen: https://raw.githubusercontent.com/c
+ lafemar-lab/clafemar-instagram/main/programados/2026-12/historias/2026-12
+ -19_1_encuesta-casa-sola.jpg\nGuía: https://claude.ai/artifact/D5X8CWtLg
+ NBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-19_1_encuesta-casa-sola.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #18 Encuesta casa sola
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #18 Encuesta casa sola
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-22-9@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261222T140000Z
+DTEND:20261222T141500Z
+SUMMARY:Instagram · #22 Encuesta mascotas
+DESCRIPTION:Sube la #22 con la encuesta Mucho / Un poco / Nada. A las 12:
+ 37 p. m. sale solo el anuncio de mañana.\n\nImagen: https://raw.githubus
+ ercontent.com/clafemar-lab/clafemar-instagram/main/programados/2026-12/hi
+ storias/2026-12-22_1_encuesta-mascotas.jpg\nGuía: https://claude.ai/arti
+ fact/D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-22_1_encuesta-mascotas.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #22 Encuesta mascotas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #22 Encuesta mascotas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-historia-2026-12-24-10@clafemar
+DTSTAMP:20261209T173800Z
+DTSTART:20261224T150000Z
+DTEND:20261224T151500Z
+SUMMARY:Instagram · #25 Brindis y caja de preguntas
+DESCRIPTION:A las 9:07 a. m. salen solas 3 historias. Sube un video corto
+  brindando junto al árbol\, sin rostros\, y cierra con la #25 y la caja 
+ de preguntas.\n\nImagen: https://raw.githubusercontent.com/clafemar-lab/c
+ lafemar-instagram/main/programados/2026-12/historias/2026-12-24_4_caja-de
+ -preguntas.jpg\nGuía: https://claude.ai/artifact/D5X8CWtLgNBj5kguCj7Etf
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2026-12/historias/2026-12-24_4_caja-de-preguntas.jpg
+LOCATION:Instagram @clafemar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: #25 Brindis y caja de preguntas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: #25 Brindis y caja de preguntas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
