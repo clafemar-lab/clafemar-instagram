@@ -42,9 +42,17 @@ def main():
     except Exception as e:
         print(f"PERMISOS: no disponible ({type(e).__name__})")
     try:
-        paginas = get(f"{GRAPH}/{VERSION}/me/accounts", {"fields": "name,link,username", "access_token": token})
+        paginas = get(f"{GRAPH}/{VERSION}/me/accounts", {"fields": "id,name,link,username,access_token", "access_token": token})
         for pg in paginas.get("data", []):
             print(f"PAGINA FACEBOOK: {pg.get('name')} | {pg.get('link')} | {pg.get('username')}")
+            try:  # últimas publicaciones de la página (nunca se imprime el token)
+                ptok = pg.get("access_token") or token
+                posts = get(f"{GRAPH}/{VERSION}/{pg['id']}/posts", {"fields": "created_time,message,permalink_url", "limit": "8", "access_token": ptok})
+                for x in posts.get("data", []):
+                    msg = (x.get("message") or "").replace("\n", " ")[:90]
+                    print(f"  FB {x.get('created_time','')[:16]} {x.get('permalink_url','')}\n     {msg}")
+            except Exception as e:
+                print(f"  FB publicaciones: no disponible ({type(e).__name__}: {str(e)[:150]})")
     except Exception as e:
         print(f"PAGINA FACEBOOK: no disponible ({type(e).__name__})")
     print("PERFIL")
