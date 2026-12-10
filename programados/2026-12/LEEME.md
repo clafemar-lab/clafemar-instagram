@@ -1,7 +1,7 @@
 # Campaña «Fiestas tranquilas» · 9 al 25 de diciembre de 2026
 
 ## Automático (Instagram)
-Sale solo a la hora indicada **cuando tiene `"aprobado": true`** en `calendario.json`. GitHub revisa a las 9:07 a. m., 12:37 p. m., 7:07 p. m. y 9:07 p. m. (hora de RD).
+Sale solo a la hora indicada **cuando tiene `"aprobado": true`** en `calendario.json`. GitHub revisa cada 15 minutos y publica cada pieza en la primera revisión a partir de su hora (hora de RD); puede salir entre 0 y 20 minutos después de la hora indicada.
 
 | Fecha | Hora | Pieza |
 |---|---|---|

@@ -93,6 +93,10 @@ def posts_del_dia(hoy, ahora=None):
     hoy_f = [dict(p, carpeta=f"publicaciones/{hoy[:4]}", origen="feriado") for p in festivos if p["fecha"] == hoy]
     prog = [p for p in (leer(RAIZ / "programados" / hoy[:7] / "calendario.json") or []) if p["fecha"] == hoy]
     if hoy_f:
+        # Los festivos salen desde las 9:00 a. m. (hora de RD), aunque GitHub revise antes
+        if ahora and any(p.get("hora", "09:00") > ahora for p in hoy_f):
+            print(f"{hoy}: feriado; sale a partir de las 09:00 (ahora son las {ahora}).")
+            return []
         for p in prog:
             print(f"{hoy}: «{p['id']}» no sale porque hoy es feriado. Muévelo a otra fecha.")
         return hoy_f
