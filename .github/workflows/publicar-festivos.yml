@@ -2,10 +2,11 @@ name: Publicar post festivo
 
 on:
   schedule:
-    # Cada 15 minutos (minutos 7, 22, 37 y 52). Cada post sale en la primera revisión a partir de su
-    # hora, y los festivos desde las 9:00 a. m. Revisar seguido compensa los retrasos de GitHub,
-    # que a veces ejecuta las tareas programadas con más de una hora de demora.
-    - cron: "7,22,37,52 * * * *"
+    # GitHub no garantiza la hora de las tareas programadas (a veces las retrasa horas o las omite).
+    # Por eso cada ejecución programada se queda "de guardia" hasta 5 h 30 min y revisa cada 4 minutos
+    # entre las 6:30 a. m. y las 10:30 p. m. (hora de RD). Basta con que una arranque para cubrir el día;
+    # la concurrencia evita que dos guardias corran a la vez.
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       fecha:
@@ -19,37 +20,65 @@ on:
 permissions:
   contents: write
 
-concurrency: publicar-festivos
+concurrency:
+  # Una sola guardia a la vez; las ejecuciones manuales no esperan detrás de ella.
+  group: publicar-${{ github.event_name == 'schedule' && 'guardia' || 'manual' }}
 
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Publicar si hoy es feriado
+      - name: Publicar (una vez si es manual; de guardia si es programada)
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IMAGEN_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
         run: |
-          ARGS=""
-          if [ -n "${{ inputs.fecha }}" ]; then ARGS="$ARGS --fecha ${{ inputs.fecha }}"; fi
-          if [ "${{ inputs.simulacro }}" = "true" ]; then ARGS="$ARGS --simulacro"; fi
-          python scripts/publicar.py $ARGS
+          git config user.name "clafemar-bot"
+          git config user.email "clafemar-bot@users.noreply.github.com"
+          guardar() {
+            if [ -n "$(git status --porcelain publicados.json)" ]; then
+              git add publicados.json
+              git commit -q -m "Registro de publicaciones"
+              git pull --rebase -q origin "${{ github.ref_name }}" && git push -q
+            fi
+          }
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            ARGS=""
+            if [ -n "${{ inputs.fecha }}" ]; then ARGS="$ARGS --fecha ${{ inputs.fecha }}"; fi
+            if [ "${{ inputs.simulacro }}" = "true" ]; then ARGS="$ARGS --simulacro"; fi
+            python scripts/publicar.py $ARGS
+            guardar
+            exit 0
+          fi
+          FIN=$(( $(date +%s) + 19800 ))   # 5 h 30 min
+          while [ "$(date +%s)" -lt "$FIN" ]; do
+            HORA=$(TZ=America/Santo_Domingo date +%H%M)
+            if [ "$HORA" -lt 0630 ] || [ "$HORA" -gt 2230 ]; then
+              echo "$(TZ=America/Santo_Domingo date +%H:%M) fuera del horario de publicación; fin de la guardia."
+              break
+            fi
+            git pull --rebase -q origin "${{ github.ref_name }}" || true
+            python scripts/publicar.py || echo "Fallo en esta revisión; se reintenta en 4 minutos."
+            guardar
+            sleep 240
+          done
       - name: Señal de actividad mensual
         # GitHub apaga las tareas programadas de repositorios públicos tras 60 días sin actividad.
         if: github.event_name == 'schedule'
         run: |
           if [ "$(date -u +%d)" = "01" ]; then date -u +%F > ultima_revision.txt; fi
-      - name: Guardar registro de publicaciones
+      - name: Guardar señal de actividad
         run: |
-          if [ -n "$(git status --porcelain publicados.json ultima_revision.txt)" ]; then
+          if [ -n "$(git status --porcelain ultima_revision.txt)" ]; then
             git config user.name "clafemar-bot"
             git config user.email "clafemar-bot@users.noreply.github.com"
-            git add publicados.json ultima_revision.txt
-            git commit -m "Registro de publicaciones"
+            git add ultima_revision.txt
+            git commit -m "Señal de actividad mensual"
             git pull --rebase -q origin "${{ github.ref_name }}" && git push
           fi
