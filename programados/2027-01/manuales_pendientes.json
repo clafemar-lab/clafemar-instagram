@@ -1,0 +1,52 @@
+{
+ "manuales": [
+  {
+   "id": "2027-01-03-1",
+   "fecha": "2027-01-03",
+   "hora": "19:30",
+   "titulo": "Encuesta de metas 2027",
+   "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Todavía no.",
+   "imagen": "historias/2027-01-03_1_encuesta-de-metas.jpg"
+  },
+  {
+   "id": "2027-01-05-1",
+   "fecha": "2027-01-05",
+   "hora": "19:30",
+   "titulo": "Encuesta: ¿cuándo vence tu seguro de vehículo?",
+   "instrucciones": "Sube esta historia con el sticker de encuesta de tres opciones: Sí / No / Ni idea. A quien vote «No» o «Ni idea», escríbele por mensaje directo y ofrécele revisarlo.",
+   "imagen": "historias/2027-01-05_1_encuesta-de-vencimiento.jpg"
+  },
+  {
+   "id": "2027-01-11-1",
+   "fecha": "2027-01-11",
+   "hora": "10:00",
+   "titulo": "Pide tu plantilla (enlace a WhatsApp)",
+   "instrucciones": "Primero comparte en historia el carrusel de las 9:00 a. m. Luego sube esta con el sticker de enlace wa.me/18095736655?text=AGENDA y el texto «Pide tu plantilla».",
+   "imagen": "historias/2027-01-11_1_pide-tu-plantilla.jpg"
+  },
+  {
+   "id": "2027-01-13-1",
+   "fecha": "2027-01-13",
+   "hora": "10:00",
+   "titulo": "Caja de preguntas sobre pólizas",
+   "instrucciones": "Sube esta historia con la caja de preguntas. Se reciben hasta el lunes 18; las respuestas salen el miércoles 20.",
+   "imagen": "historias/2027-01-13_1_caja-de-preguntas.jpg"
+  },
+  {
+   "id": "2027-01-20-2",
+   "fecha": "2027-01-20",
+   "hora": "13:00",
+   "titulo": "Respuestas de la caja de preguntas",
+   "instrucciones": "Después de la portada de las 12:37, sube esta imagen una vez por cada pregunta: pega la pregunta con «Compartir» y escribe la respuesta debajo. Sin precios ni montos.",
+   "imagen": "historias/2027-01-20_2_fondo-para-cada-respuesta.jpg"
+  },
+  {
+   "id": "2027-01-29-1",
+   "fecha": "2027-01-29",
+   "hora": "12:30",
+   "titulo": "Encuesta: ¿cumpliste tu checklist?",
+   "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Me falta poco / No. A quien vote «Me falta poco» o «No», escríbele y ofrécele ayuda.",
+   "imagen": "historias/2027-01-29_1_encuesta-de-cierre.jpg"
+  }
+ ]
+}

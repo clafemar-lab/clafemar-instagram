@@ -1,0 +1,32 @@
+[
+ {
+  "id": "reel-checklist-enero",
+  "fecha": "2027-01-10",
+  "hora": "19:00",
+  "dur": 22,
+  "escenas": [
+   {"a": 0, "b": 3.4, "k": "intro", "eb": "Enero en orden", "t": "Tu checklist de seguros de enero", "ic": "documento"},
+   {"a": 3.4, "b": 7.2, "k": "paso", "n": "1", "t": "¿Sabes cuándo vence cada póliza?", "ic": "reloj"},
+   {"a": 7.2, "b": 11, "k": "paso", "n": "2", "t": "¿Tus datos están al día?", "s": "Los tuyos y los de tu vehículo", "ic": "auto"},
+   {"a": 11, "b": 14.8, "k": "paso", "n": "3", "t": "¿Lo asegurado vale lo mismo que hoy?", "s": "Casa, vehículo y bienes", "ic": "casa"},
+   {"a": 14.8, "b": 18.6, "k": "paso", "n": "4", "t": "¿Tus beneficiarios son los correctos?", "ic": "familia"},
+   {"a": 18.6, "b": 22, "k": "cierre", "t": "Escríbenos «AGENDA»"}
+  ],
+  "texto": "Tu checklist de seguros de enero en 30 segundos ✅\n\n1. ¿Sabes cuándo vence cada póliza?\n2. ¿Tus datos y los de tu vehículo están al día?\n3. ¿Las sumas aseguradas reflejan el valor actual de tu casa, tu vehículo y tus bienes?\n4. ¿Tus beneficiarios son los correctos?\n\nSi alguna respuesta fue «no sé», escríbenos AGENDA por WhatsApp al 809-573-6655. Te enviamos un calendario para anotar tus vencimientos y revisamos tus pólizas contigo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
+ },
+ {
+  "id": "reel-anual-o-cuotas",
+  "fecha": "2027-01-24",
+  "hora": "19:00",
+  "dur": 22,
+  "escenas": [
+   {"a": 0, "b": 3.4, "k": "intro", "eb": "Enero en orden", "t": "¿Pagas tu seguro de una vez o en cuotas?", "ic": "calcular"},
+   {"a": 3.4, "b": 7.2, "k": "paso", "n": "1", "t": "Pago anual", "s": "Una sola fecha que recordar en todo el año", "ic": "documento"},
+   {"a": 7.2, "b": 11, "k": "paso", "n": "2", "t": "Pago en cuotas", "s": "Repartes el pago en varias fechas", "ic": "reloj"},
+   {"a": 11, "b": 14.8, "k": "paso", "n": "3", "t": "Sea cual sea, anótalo", "s": "Cada fecha de pago en tu calendario", "ic": "chat"},
+   {"a": 14.8, "b": 18.6, "k": "paso", "n": "4", "t": "Pagar a tiempo mantiene tu cobertura", "s": "Revisa las condiciones de tu póliza", "ic": "escudo"},
+   {"a": 18.6, "b": 22, "k": "cierre", "t": "Te ayudamos a planificarlo"}
+  ],
+  "texto": "¿Pagas tu seguro de una vez o en cuotas? 🗓️\n\n• Pago anual: una sola fecha que recordar en todo el año.\n• Pago en cuotas: repartes el pago en varias fechas.\n\nSea cual sea tu forma de pago, anota cada fecha en tu calendario. Pagar a tiempo mantiene tu cobertura activa; revisa las condiciones de tu póliza.\n\n¿No sabes qué forma de pago te conviene? Escríbenos y lo vemos juntos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
+ }
+]

@@ -42,5 +42,15 @@
   "t": "Oficinas cerradas<br><i>por Año Nuevo</i>",
   "fechas": "Desde hoy jueves 31 a las 12:00 m.<br>hasta el lunes 4 de enero.",
   "vuelta": "Volvemos el <b>martes 5 de enero</b>."
+ },
+ {
+  "id": "aviso-duarte-historia",
+  "formato": "historia",
+  "fecha": "2027-01-25",
+  "hora": "09:00",
+  "eb": "Aviso de feriado",
+  "t": "Oficinas cerradas<br><i>por feriado</i>",
+  "fechas": "Hoy lunes 25 de enero<br>es feriado por el natalicio de Duarte.",
+  "vuelta": "Volvemos <b>mañana martes 26</b>."
  }
 ]

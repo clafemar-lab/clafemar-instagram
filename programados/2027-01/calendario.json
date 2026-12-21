@@ -51,6 +51,56 @@
   "aprobado_el": "2026-12-08"
  },
  {
+  "fecha": "2027-01-09",
+  "hora": "19:00",
+  "id": "historia-01-09-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-09_1_anuncio-del-reel.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-10",
+  "hora": "19:00",
+  "id": "reel-checklist-enero",
+  "tipo": "reel",
+  "video": "reels/2027-01-10_reel-checklist-enero.mp4",
+  "portada": "reels/2027-01-10_reel-checklist-enero_portada.jpg",
+  "texto": "Tu checklist de seguros de enero en 30 segundos ✅\n\n1. ¿Sabes cuándo vence cada póliza?\n2. ¿Tus datos y los de tu vehículo están al día?\n3. ¿Las sumas aseguradas reflejan el valor actual de tu casa, tu vehículo y tus bienes?\n4. ¿Tus beneficiarios son los correctos?\n\nSi alguna respuesta fue «no sé», escríbenos AGENDA por WhatsApp al 809-573-6655. Te enviamos un calendario para anotar tus vencimientos y revisamos tus pólizas contigo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-10",
+  "hora": "20:30",
+  "id": "historia-01-10-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-10_1_anuncio-del-carrusel.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-11",
+  "hora": "09:00",
+  "id": "agenda-seguros-2027",
+  "tipo": "carrusel",
+  "imagenes": [
+   "2027-01-11_agenda-seguros-2027_1.jpg",
+   "2027-01-11_agenda-seguros-2027_2.jpg",
+   "2027-01-11_agenda-seguros-2027_3.jpg",
+   "2027-01-11_agenda-seguros-2027_4.jpg",
+   "2027-01-11_agenda-seguros-2027_5.jpg",
+   "2027-01-11_agenda-seguros-2027_6.jpg",
+   "2027-01-11_agenda-seguros-2027_7.jpg",
+   "2027-01-11_agenda-seguros-2027_8.jpg"
+  ],
+  "texto": "Tu agenda de seguros 2027 📅\n\nCada momento del año tiene algo que revisar:\n\n• Enero: todas tus pólizas, con fechas de vencimiento, datos y beneficiarios al día.\n• Al renovar el marbete: tu seguro de vehículo.\n• Antes de cada viaje: tu seguro de viaje.\n• Inicio de clases: el plan de salud de tus hijos.\n• De junio a noviembre, temporada ciclónica: tu seguro de hogar.\n• En cada vencimiento: renueva a tiempo.\n\n¿Quieres un calendario para anotar tus vencimientos? Escríbenos AGENDA por WhatsApp al 809-573-6655 y te lo enviamos 💬\n\nGuárdalo para tenerlo a mano todo el año.\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
   "fecha": "2027-01-12",
   "hora": "09:00",
   "tipo": "educa",
@@ -103,6 +153,34 @@
   "aprobado_el": "2026-12-08"
  },
  {
+  "fecha": "2027-01-17",
+  "hora": "19:00",
+  "id": "historia-01-17-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-17_1_anuncio-del-carrusel.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-18",
+  "hora": "09:00",
+  "id": "ordena-tus-documentos",
+  "tipo": "carrusel",
+  "imagenes": [
+   "2027-01-18_ordena-tus-documentos_1.jpg",
+   "2027-01-18_ordena-tus-documentos_2.jpg",
+   "2027-01-18_ordena-tus-documentos_3.jpg",
+   "2027-01-18_ordena-tus-documentos_4.jpg",
+   "2027-01-18_ordena-tus-documentos_5.jpg",
+   "2027-01-18_ordena-tus-documentos_6.jpg",
+   "2027-01-18_ordena-tus-documentos_7.jpg"
+  ],
+  "texto": "Ordena tus documentos de seguro en 5 pasos 🗂️\n\n1. Ten una carpeta física y una digital con tus pólizas y cada renovación.\n2. Fotografía tus carnés de vehículo y de salud para tenerlos en el teléfono.\n3. Anota los números de asistencia: el de tu aseguradora y el de Clafemar, 809-573-6655.\n4. Apunta las fechas de pago, sobre todo si pagas en cuotas.\n5. Cuéntale a alguien de tu familia dónde está todo.\n\nCuando llega una emergencia, tener todo a mano ahorra tiempo y preocupaciones.\n\n¿Te ayudamos a organizarlo? Escríbenos por mensaje directo o WhatsApp 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
   "fecha": "2027-01-19",
   "hora": "09:00",
   "tipo": "educa",
@@ -119,6 +197,16 @@
   "aprobado": true,
   "aprobado_por": "Gerencia General",
   "aprobado_el": "2026-12-08"
+ },
+ {
+  "fecha": "2027-01-20",
+  "hora": "12:37",
+  "id": "historia-01-20-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-20_1_portada-de-respuestas.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
  },
  {
   "fecha": "2027-01-22",
@@ -151,6 +239,37 @@
   "aprobado": true,
   "aprobado_por": "Gerencia General",
   "aprobado_el": "2026-12-08"
+ },
+ {
+  "fecha": "2027-01-23",
+  "hora": "19:00",
+  "id": "historia-01-23-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-23_1_anuncio-del-reel.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-24",
+  "hora": "19:00",
+  "id": "reel-anual-o-cuotas",
+  "tipo": "reel",
+  "video": "reels/2027-01-24_reel-anual-o-cuotas.mp4",
+  "portada": "reels/2027-01-24_reel-anual-o-cuotas_portada.jpg",
+  "texto": "¿Pagas tu seguro de una vez o en cuotas? 🗓️\n\n• Pago anual: una sola fecha que recordar en todo el año.\n• Pago en cuotas: repartes el pago en varias fechas.\n\nSea cual sea tu forma de pago, anota cada fecha en tu calendario. Pagar a tiempo mantiene tu cobertura activa; revisa las condiciones de tu póliza.\n\n¿No sabes qué forma de pago te conviene? Escríbenos y lo vemos juntos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "facebook": true,
+  "aprobado": false
+ },
+ {
+  "fecha": "2027-01-25",
+  "hora": "09:00",
+  "id": "aviso-duarte-historia",
+  "tipo": "historia",
+  "imagen": "avisos/2027-01-25_aviso-duarte-historia.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
  },
  {
   "fecha": "2027-01-27",
@@ -201,5 +320,15 @@
   "aprobado": true,
   "aprobado_por": "Gerencia General",
   "aprobado_el": "2026-12-08"
+ },
+ {
+  "fecha": "2027-01-31",
+  "hora": "19:00",
+  "id": "historia-01-31-1",
+  "tipo": "historia",
+  "imagen": "historias/2027-01-31_1_cierre-del-mes.jpg",
+  "texto": "",
+  "facebook": true,
+  "aprobado": false
  }
 ]

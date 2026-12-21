@@ -1,0 +1,17 @@
+CAMPAÑA «ENERO EN ORDEN» · ENERO 2027
+
+Datos:
+  piezas.json   carruseles e historias (automáticas y a mano)
+  reels.json    reels sin audio (la música se elige en Instagram)
+
+Generar (salida en programados/2027-01/):
+  node programados/enero/generar.js          carruseles, historias, calendario.json y manuales.json
+  node programados/enero/generar_reels.js    reels MP4 y portadas
+  node programados/avisos/generar.js         aviso de oficina cerrada del lunes 25 (avisos.json)
+  node programados/enero/agenda/generar_agenda.js   plantilla AGENDA en PDF y JPG
+
+Las piezas nuevas entran con "aprobado": false. Las 12 semanales ya aprobadas no se tocan
+(solo se les fijó la hora 09:00 por decisión de la gerencia).
+Las historias a mano se escriben en manuales_pendientes.json mientras no estén aprobadas, para que no
+lleguen aún al calendario de Google. Al aprobarlas, poner "manuales_aprobadas": true en piezas.json y
+volver a generar: se escribe manuales.json, que alimenta el calendario de la oficina.
