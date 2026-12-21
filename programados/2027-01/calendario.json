@@ -1,6 +1,7 @@
 [
  {
   "fecha": "2027-01-05",
+  "hora": "09:00",
   "tipo": "educa",
   "eyebrow": "Consejo Clafemar",
   "titulo": "Enero: el mes ideal para revisar tus pólizas",
@@ -19,6 +20,7 @@
  },
  {
   "fecha": "2027-01-07",
+  "hora": "09:00",
   "tipo": "protege",
   "eyebrow": "Seguro de salud",
   "titulo": "Tu salud no puede esperar",
@@ -36,6 +38,7 @@
  },
  {
   "fecha": "2027-01-09",
+  "hora": "09:00",
   "tipo": "conecta",
   "eyebrow": "¿Sabías que…?",
   "titulo": "Un corredor trabaja para ti, no para la aseguradora.",
@@ -49,6 +52,7 @@
  },
  {
   "fecha": "2027-01-12",
+  "hora": "09:00",
   "tipo": "educa",
   "eyebrow": "Consejo Clafemar",
   "titulo": "Si tienes un accidente de tránsito",
@@ -68,6 +72,7 @@
  },
  {
   "fecha": "2027-01-14",
+  "hora": "09:00",
   "tipo": "protege",
   "eyebrow": "Seguro de vehículo",
   "titulo": "Seguro de ley o seguro full: ¿cuál es la diferencia?",
@@ -85,6 +90,7 @@
  },
  {
   "fecha": "2027-01-16",
+  "hora": "09:00",
   "tipo": "conecta",
   "eyebrow": "Más de 30 años",
   "titulo": "Tres décadas cuidando a familias y empresas de La Vega.",
@@ -98,6 +104,7 @@
  },
  {
   "fecha": "2027-01-19",
+  "hora": "09:00",
   "tipo": "educa",
   "eyebrow": "Consejo Clafemar",
   "titulo": "3 errores al contratar un seguro",
@@ -115,6 +122,7 @@
  },
  {
   "fecha": "2027-01-22",
+  "hora": "09:00",
   "tipo": "protege",
   "eyebrow": "Seguro de hogar",
   "titulo": "Tu hogar y todo lo que hay dentro",
@@ -132,6 +140,7 @@
  },
  {
   "fecha": "2027-01-23",
+  "hora": "09:00",
   "tipo": "conecta",
   "eyebrow": "Así trabajamos",
   "titulo": "Escuchamos. Comparamos. Te acompañamos.",
@@ -145,6 +154,7 @@
  },
  {
   "fecha": "2027-01-27",
+  "hora": "09:00",
   "tipo": "educa",
   "eyebrow": "Consejo Clafemar",
   "titulo": "¿Qué es el deducible?",
@@ -162,6 +172,7 @@
  },
  {
   "fecha": "2027-01-28",
+  "hora": "09:00",
   "tipo": "protege",
   "eyebrow": "Seguro de vida",
   "titulo": "Proteger a los que amas también es planificar",
@@ -179,6 +190,7 @@
  },
  {
   "fecha": "2027-01-30",
+  "hora": "09:00",
   "tipo": "conecta",
   "eyebrow": "Estamos para ti",
   "titulo": "Tu tranquilidad, bajo nuestro paraguas.",
