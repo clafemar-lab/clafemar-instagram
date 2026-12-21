@@ -154,7 +154,7 @@
   "imagen": "avisos/2026-12-23_aviso-navidad.jpg",
   "texto": "Aviso de fiestas 🎄\n\nNuestras oficinas estarán cerradas desde el jueves 24 a las 12:00 del mediodía hasta el domingo 27 de diciembre. Volvemos el lunes 28 en horario habitual.\n\nMientras tanto, seguimos trabajando para ti de forma virtual por todas nuestras vías:\n\n• WhatsApp y llamadas: 809-573-6655\n• Correo: clafemar@gmail.com\n• Mensaje directo en Instagram y Facebook\n\nSi tienes un accidente, escríbenos o llámanos al 809-573-6655 a cualquier hora.\n\nFelices fiestas de parte de todo el equipo de Clafemar.\n\n#Clafemar #FelicesFiestas #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true
  },
  {
   "fecha": "2026-12-23",
@@ -210,7 +210,7 @@
   "imagen": "avisos/2026-12-24_aviso-navidad-historia.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true
  },
  {
   "fecha": "2026-12-30",
@@ -219,7 +219,7 @@
   "imagen": "avisos/2026-12-30_aviso-ano-nuevo.jpg",
   "texto": "Aviso de fin de año ✨\n\nNuestras oficinas estarán cerradas desde el jueves 31 de diciembre a las 12:00 del mediodía hasta el lunes 4 de enero, que es feriado por el Día de los Santos Reyes. Volvemos el martes 5 de enero en horario habitual.\n\nMientras tanto, seguimos trabajando para ti de forma virtual por todas nuestras vías:\n\n• WhatsApp y llamadas: 809-573-6655\n• Correo: clafemar@gmail.com\n• Mensaje directo en Instagram y Facebook\n\nSi tienes un accidente, escríbenos o llámanos al 809-573-6655 a cualquier hora.\n\nFeliz Año Nuevo de parte de todo el equipo de Clafemar.\n\n#Clafemar #FelizAñoNuevo #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true
  },
  {
   "fecha": "2026-12-31",
@@ -229,6 +229,6 @@
   "imagen": "avisos/2026-12-31_aviso-ano-nuevo-historia.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true
  }
 ]
