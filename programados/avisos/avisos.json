@@ -1,0 +1,46 @@
+[
+ {
+  "id": "aviso-navidad",
+  "formato": "post",
+  "fecha": "2026-12-23",
+  "hora": "09:00",
+  "eb": "Aviso de fiestas",
+  "t": "Oficinas cerradas<br><i>por Navidad</i>",
+  "fechas": "Desde el jueves 24 a las 12:00 m.<br>hasta el domingo 27 de diciembre.",
+  "vuelta": "Volvemos el <b>lunes 28</b> en horario habitual.",
+  "pie": "Felices fiestas",
+  "texto": "Aviso de fiestas 🎄\n\nNuestras oficinas estarán cerradas desde el jueves 24 a las 12:00 del mediodía hasta el domingo 27 de diciembre. Volvemos el lunes 28 en horario habitual.\n\nMientras tanto, seguimos trabajando para ti de forma virtual por todas nuestras vías:\n\n• WhatsApp y llamadas: 809-573-6655\n• Correo: clafemar@gmail.com\n• Mensaje directo en Instagram y Facebook\n\nSi tienes un accidente, escríbenos o llámanos al 809-573-6655 a cualquier hora.\n\nFelices fiestas de parte de todo el equipo de Clafemar.\n\n#Clafemar #FelicesFiestas #LaVega"
+ },
+ {
+  "id": "aviso-navidad-historia",
+  "formato": "historia",
+  "fecha": "2026-12-24",
+  "hora": "19:00",
+  "eb": "Aviso de fiestas",
+  "t": "Oficinas cerradas<br><i>por Navidad</i>",
+  "fechas": "Desde hoy jueves 24 a las 12:00 m.<br>hasta el domingo 27 de diciembre.",
+  "vuelta": "Volvemos el <b>lunes 28</b>."
+ },
+ {
+  "id": "aviso-ano-nuevo",
+  "formato": "post",
+  "fecha": "2026-12-30",
+  "hora": "09:00",
+  "eb": "Aviso de fin de año",
+  "t": "Oficinas cerradas<br><i>por Año Nuevo</i>",
+  "fechas": "Desde el jueves 31 de diciembre a las 12:00 m.<br>hasta el lunes 4 de enero.",
+  "vuelta": "Volvemos el <b>martes 5 de enero</b>.",
+  "pie": "Feliz 2027",
+  "texto": "Aviso de fin de año ✨\n\nNuestras oficinas estarán cerradas desde el jueves 31 de diciembre a las 12:00 del mediodía hasta el lunes 4 de enero, que es feriado por el Día de los Santos Reyes. Volvemos el martes 5 de enero en horario habitual.\n\nMientras tanto, seguimos trabajando para ti de forma virtual por todas nuestras vías:\n\n• WhatsApp y llamadas: 809-573-6655\n• Correo: clafemar@gmail.com\n• Mensaje directo en Instagram y Facebook\n\nSi tienes un accidente, escríbenos o llámanos al 809-573-6655 a cualquier hora.\n\nFeliz Año Nuevo de parte de todo el equipo de Clafemar.\n\n#Clafemar #FelizAñoNuevo #LaVega"
+ },
+ {
+  "id": "aviso-ano-nuevo-historia",
+  "formato": "historia",
+  "fecha": "2026-12-31",
+  "hora": "19:00",
+  "eb": "Aviso de fin de año",
+  "t": "Oficinas cerradas<br><i>por Año Nuevo</i>",
+  "fechas": "Desde hoy jueves 31 a las 12:00 m.<br>hasta el lunes 4 de enero.",
+  "vuelta": "Volvemos el <b>martes 5 de enero</b>."
+ }
+]
