@@ -11,12 +11,13 @@
    "Sumas aseguradas actualizadas",
    "Beneficiarios correctos"
   ],
-  "texto": "Empieza el año con tus seguros en orden 📋\n\nRevisa cuándo vencen tus pólizas, que tus datos estén al día, que las sumas aseguradas correspondan al valor actual de lo que proteges y que tus beneficiarios sean los correctos.\n\nSi quieres, lo revisamos contigo sin costo.\n\nEscríbenos por mensaje directo o WhatsApp 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
+  "texto": "¿Por qué en enero? Porque en un año cambian más cosas de las que parece 📋\n\nQuizás remodelaste la casa, compraste equipos nuevos o cambiaste de vehículo. Quizás llegó un bebé, te casaste o cambiaste de trabajo. Cada uno de esos cambios puede afectar lo que tu póliza debería cubrir.\n\nUn truco: casi todo lo que hay que revisar está en la primera página de tu póliza, la que resume tus datos, coberturas y fechas. Tómale una foto, envíanosla por WhatsApp al 809-573-6655 y la revisamos contigo sin costo 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
   "id": "2027-01-05_educa",
   "imagen": "2027-01-05_educa.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-07",
@@ -29,12 +30,13 @@
    "Te explicamos coberturas y exclusiones",
    "Te acompañamos en cada reclamación"
   ],
-  "texto": "Elegir un plan de salud no debería ser complicado 🩺\n\nTe ayudamos a comparar opciones de distintas aseguradoras y a entender qué cubre cada plan, para que elijas el que de verdad se ajusta a ti y a tu familia.\n\nCuéntanos qué necesitas y te orientamos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeSalud #CorredorDeSeguros #LaVega",
+  "texto": "Al comparar planes de salud, el precio es solo una parte. Estas preguntas te ayudan a ver la otra 🩺\n\n• ¿Mis médicos y mi clínica de confianza están en la red del plan?\n• ¿Hay períodos de espera para algunos servicios?\n• ¿Cómo se manejan las condiciones de salud que ya tengo?\n• ¿Qué parte me toca pagar en consultas, estudios y medicamentos?\n\nSi no sabes cómo responderlas con tu plan actual, escríbenos y lo revisamos juntos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeSalud #CorredorDeSeguros #LaVega",
   "id": "2027-01-07_protege",
   "imagen": "2027-01-07_protege.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-09",
@@ -43,12 +45,13 @@
   "eyebrow": "¿Sabías que…?",
   "titulo": "Un corredor trabaja para ti, no para la aseguradora.",
   "sub": "Comparamos, te asesoramos y te acompañamos.",
-  "texto": "¿Corredor de seguros o aseguradora? 🤝\n\nLa aseguradora ofrece sus propios productos. Un corredor, en cambio, compara opciones de distintas aseguradoras, te explica las diferencias y te acompaña en renovaciones y reclamaciones.\n\nEn Clafemar llevamos más de 30 años haciendo justo eso.\n\n¿Tienes dudas? Escríbenos 💬\n\n#Clafemar #CorredorDeSeguros #LaVega",
+  "texto": "¿Qué significa eso en el día a día? 🤝\n\nCuando renuevas, volvemos a comparar para ver si tu póliza sigue siendo la que más te conviene. Cuando tienes un siniestro, te guiamos con los documentos y damos seguimiento con la aseguradora. Y cuando tienes una duda, hablas con personas que conocen tu caso.\n\nMás de 30 años en La Vega trabajando así.\n\nEscríbenos y conversemos 💬\n\n#Clafemar #CorredorDeSeguros #LaVega",
   "id": "2027-01-09_conecta",
   "imagen": "2027-01-09_conecta.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-09",
@@ -58,7 +61,9 @@
   "imagen": "historias/2027-01-09_1_anuncio-del-reel.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-10",
@@ -67,9 +72,11 @@
   "tipo": "reel",
   "video": "reels/2027-01-10_reel-checklist-enero.mp4",
   "portada": "reels/2027-01-10_reel-checklist-enero_portada.jpg",
-  "texto": "Tu checklist de seguros de enero en 30 segundos ✅\n\n1. ¿Sabes cuándo vence cada póliza?\n2. ¿Tus datos y los de tu vehículo están al día?\n3. ¿Las sumas aseguradas reflejan el valor actual de tu casa, tu vehículo y tus bienes?\n4. ¿Tus beneficiarios son los correctos?\n\nSi alguna respuesta fue «no sé», escríbenos AGENDA por WhatsApp al 809-573-6655. Te enviamos un calendario para anotar tus vencimientos y revisamos tus pólizas contigo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "texto": "Si alguna respuesta fue «no sé», aquí tienes por dónde empezar ✅\n\n• Vencimiento: aparece en la primera página de tu póliza.\n• Datos: si cambiaste de dirección, teléfono o vehículo, envíanos los datos nuevos.\n• Valor asegurado: te ayudamos a estimar cuánto vale hoy lo que proteges.\n• Beneficiarios: el cambio se solicita a la aseguradora; nosotros te guiamos con el trámite.\n\nEscríbenos AGENDA por WhatsApp al 809-573-6655 y te enviamos un calendario para anotar tus vencimientos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-10",
@@ -79,7 +86,9 @@
   "imagen": "historias/2027-01-10_1_anuncio-del-carrusel.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-11",
@@ -96,9 +105,11 @@
    "2027-01-11_agenda-seguros-2027_7.jpg",
    "2027-01-11_agenda-seguros-2027_8.jpg"
   ],
-  "texto": "Tu agenda de seguros 2027 📅\n\nCada momento del año tiene algo que revisar:\n\n• Enero: todas tus pólizas, con fechas de vencimiento, datos y beneficiarios al día.\n• Al renovar el marbete: tu seguro de vehículo.\n• Antes de cada viaje: tu seguro de viaje.\n• Inicio de clases: el plan de salud de tus hijos.\n• De junio a noviembre, temporada ciclónica: tu seguro de hogar.\n• En cada vencimiento: renueva a tiempo.\n\n¿Quieres un calendario para anotar tus vencimientos? Escríbenos AGENDA por WhatsApp al 809-573-6655 y te lo enviamos 💬\n\nGuárdalo para tenerlo a mano todo el año.\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "texto": "Un calendario solo funciona si te avisa a tiempo 📅\n\nTres ideas para que este no se quede en el olvido:\n• Pon una alarma en tu teléfono un mes antes de cada vencimiento.\n• Si pagas en cuotas, agrega un recordatorio unos días antes de cada pago.\n• Cuando llegue la renovación, léela antes de pagar: las condiciones o las sumas aseguradas pueden cambiar de un año a otro.\n\nEscríbenos AGENDA por WhatsApp al 809-573-6655 y te enviamos una plantilla para anotar todas tus pólizas en una sola hoja 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-12",
@@ -113,12 +124,13 @@
    "Intercambia datos con el otro conductor",
    "Avísanos antes de reparar el vehículo"
   ],
-  "texto": "Saber qué hacer en esos minutos marca la diferencia 🚗\n\nGuarda este post: estos cinco pasos te ayudan a protegerte y a que tu reclamación avance sin contratiempos. Y recuerda: no firmes acuerdos sin antes consultarnos.\n\nGuárdalo y compártelo con quien maneja 📌\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #SeguroDeVehículo #LaVega",
+  "texto": "Los cinco pasos de la imagen funcionan mejor si te preparas antes 🚗\n\nLleva siempre en el vehículo:\n• El carnet de tu seguro\n• La matrícula\n• Tu licencia de conducir vigente\n\nY guarda hoy en tu teléfono el número de asistencia de tu aseguradora y el nuestro: 809-573-6655.\n\nEn el momento del accidente, no firmes acuerdos ni aceptes responsabilidades sin antes consultarnos. Escríbenos a cualquier hora.\n\nGuárdalo y compártelo con quien maneja 📌\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #SeguroDeVehículo #LaVega",
   "id": "2027-01-12_educa",
   "imagen": "2027-01-12_educa.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-14",
@@ -131,12 +143,13 @@
    "Full: además protege tu propio vehículo",
    "Te ayudamos a elegir según tu caso"
   ],
-  "texto": "Es una de las dudas más frecuentes 🚘\n\nEl seguro de ley es obligatorio y responde por los daños que causes a otras personas o a sus bienes. Un seguro full suma protección para tu propio vehículo. Las coberturas exactas varían según la aseguradora y el plan.\n\nEscríbenos y te explicamos las opciones para tu vehículo 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeVehículo #CorredorDeSeguros #LaVega",
+  "texto": "¿Cómo saber cuál te conviene? Algunas pistas 🚘\n\n• Si tu vehículo está financiado, el banco suele exigir una cobertura más amplia que la de ley.\n• Si tu vehículo es nuevo o de alto valor, piensa cuánto te costaría repararlo o reponerlo por tu cuenta.\n• «Full» no es igual en todas las aseguradoras: pregunta si incluye robo, incendio, rotura de cristales y asistencia vial.\n\nCuéntanos sobre tu vehículo y te mostramos opciones 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeVehículo #CorredorDeSeguros #LaVega",
   "id": "2027-01-14_protege",
   "imagen": "2027-01-14_protege.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-16",
@@ -145,12 +158,13 @@
   "eyebrow": "Más de 30 años",
   "titulo": "Tres décadas cuidando a familias y empresas de La Vega.",
   "sub": "Gracias por confiar en nosotros.",
-  "texto": "Más de 30 años después, seguimos aquí 🤝\n\nCada póliza que hemos acompañado es una historia de confianza. Gracias a las familias y empresas de La Vega que nos han elegido todo este tiempo.\n\nTu tranquilidad, bajo nuestro paraguas.\n\n#Clafemar #MásDe30Años #LaVega",
+  "texto": "En 30 años han cambiado muchas cosas: las pólizas llegan por correo, las dudas se resuelven por WhatsApp y las fotos de un siniestro se envían desde el teléfono. Lo que no ha cambiado es la forma de trabajar: de cerca, conociendo a cada cliente 🤝\n\n¿Llevas años con nosotros? Cuéntanos en los comentarios desde cuándo nos acompañas.\n\nTu tranquilidad, bajo nuestro paraguas.\n\n#Clafemar #MásDe30Años #LaVega",
   "id": "2027-01-16_conecta",
   "imagen": "2027-01-16_conecta.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-17",
@@ -160,7 +174,9 @@
   "imagen": "historias/2027-01-17_1_anuncio-del-carrusel.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-18",
@@ -176,9 +192,11 @@
    "2027-01-18_ordena-tus-documentos_6.jpg",
    "2027-01-18_ordena-tus-documentos_7.jpg"
   ],
-  "texto": "Ordena tus documentos de seguro en 5 pasos 🗂️\n\n1. Ten una carpeta física y una digital con tus pólizas y cada renovación.\n2. Fotografía tus carnés de vehículo y de salud para tenerlos en el teléfono.\n3. Anota los números de asistencia: el de tu aseguradora y el de Clafemar, 809-573-6655.\n4. Apunta las fechas de pago, sobre todo si pagas en cuotas.\n5. Cuéntale a alguien de tu familia dónde está todo.\n\nCuando llega una emergencia, tener todo a mano ahorra tiempo y preocupaciones.\n\n¿Te ayudamos a organizarlo? Escríbenos por mensaje directo o WhatsApp 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "texto": "Para tu carpeta digital, tres trucos 🗂️\n\n• Ponle a cada archivo un nombre fácil de encontrar, por ejemplo: «Vehículo – póliza 2027».\n• Guárdala en una nube que alguien de tu familia también pueda abrir.\n• No botes enseguida las pólizas anteriores: una reclamación puede referirse a algo que pasó cuando todavía estaban vigentes.\n\n¿Te ayudamos a organizarlo? Escríbenos y revisamos tus pólizas contigo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-19",
@@ -191,12 +209,13 @@
    "No leer las exclusiones",
    "No actualizar las sumas aseguradas"
   ],
-  "texto": "Evitarlos te ahorra sorpresas cuando más necesitas tu seguro ⚠️\n\nEl seguro más barato no siempre es el que mejor te protege. Lee qué no cubre tu póliza y actualiza cada año el valor de lo que aseguras.\n\nPara eso estamos: para revisarlo contigo.\n\n¿Quieres que revisemos tu póliza? Escríbenos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
+  "texto": "Y hay un cuarto error que vemos con frecuencia: no avisar cuando algo cambia ⚠️\n\nSi empiezas a usar tu vehículo para trabajar o transportar pasajeros, si alquilas tu casa o si instalas un negocio en ella, tu aseguradora debe saberlo. Un cambio no informado puede complicar una reclamación.\n\nPara evitar los otros tres: compara opciones con las mismas coberturas, pide que te expliquen las exclusiones antes de firmar y revisa cada año el valor asegurado.\n\n¿Hubo cambios en tu caso? Escríbenos y lo revisamos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
   "id": "2027-01-19_educa",
   "imagen": "2027-01-19_educa.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-20",
@@ -206,7 +225,9 @@
   "imagen": "historias/2027-01-20_1_portada-de-respuestas.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-22",
@@ -219,12 +240,13 @@
    "Opciones según el tipo de propiedad",
    "Asesoría para elegir la suma asegurada"
   ],
-  "texto": "Tu casa es mucho más que paredes 🏠\n\nUn seguro de hogar puede proteger la vivienda y lo que hay dentro frente a distintos imprevistos. Las coberturas dependen de la aseguradora y del plan que elijas: te ayudamos a encontrar el adecuado.\n\nCuéntanos sobre tu hogar y te orientamos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeHogar #CorredorDeSeguros #LaVega",
+  "texto": "Un consejo que te ahorra tiempo si algún día tienes que reclamar 🏠\n\nRecorre tu casa con el teléfono y graba un video de cada habitación: muebles, electrodomésticos y equipos. Guarda también las facturas de lo más valioso. Ese inventario ayuda a calcular la suma asegurada y a sustentar una reclamación.\n\n¿Vives alquilado? Existen opciones para proteger lo que hay dentro, aunque la vivienda no sea tuya.\n\nCuéntanos sobre tu hogar y te orientamos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeHogar #CorredorDeSeguros #LaVega",
   "id": "2027-01-22_protege",
   "imagen": "2027-01-22_protege.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-23",
@@ -233,12 +255,13 @@
   "eyebrow": "Así trabajamos",
   "titulo": "Escuchamos. Comparamos. Te acompañamos.",
   "sub": "Antes, durante y después de contratar.",
-  "texto": "Así es la asesoría Clafemar 🤝\n\nPrimero escuchamos lo que necesitas. Luego comparamos opciones de distintas aseguradoras. Y después seguimos contigo: en renovaciones, cambios de póliza y reclamaciones.\n\nEscríbenos y empecemos 💬\n\n#Clafemar #CorredorDeSeguros #LaVega",
+  "texto": "¿Quieres empezar? Esto nos ayuda en la primera conversación 🤝\n\n• Tu cédula\n• La póliza que tienes hoy, si tienes una\n• Los datos de lo que quieres proteger: el vehículo, la vivienda o las personas a incluir\n• Qué te preocupa o qué no te gustó de experiencias anteriores\n\nCon eso comparamos opciones y te explicamos las diferencias en simple. Escríbenos por WhatsApp al 809-573-6655 💬\n\n#Clafemar #CorredorDeSeguros #LaVega",
   "id": "2027-01-23_conecta",
   "imagen": "2027-01-23_conecta.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-23",
@@ -248,7 +271,9 @@
   "imagen": "historias/2027-01-23_1_anuncio-del-reel.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-24",
@@ -257,9 +282,11 @@
   "tipo": "reel",
   "video": "reels/2027-01-24_reel-anual-o-cuotas.mp4",
   "portada": "reels/2027-01-24_reel-anual-o-cuotas_portada.jpg",
-  "texto": "¿Pagas tu seguro de una vez o en cuotas? 🗓️\n\n• Pago anual: una sola fecha que recordar en todo el año.\n• Pago en cuotas: repartes el pago en varias fechas.\n\nSea cual sea tu forma de pago, anota cada fecha en tu calendario. Pagar a tiempo mantiene tu cobertura activa; revisa las condiciones de tu póliza.\n\n¿No sabes qué forma de pago te conviene? Escríbenos y lo vemos juntos 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
+  "texto": "Antes de elegir, haz estas tres preguntas 🗓️\n\n• ¿El total que pago es el mismo de una vez o en cuotas?\n• Si me atraso en una cuota, ¿cuántos días de gracia tengo?\n• ¿Puedo cargar el pago automáticamente a mi tarjeta o cuenta?\n\nLas respuestas cambian según la aseguradora y la póliza. Escríbenos y las vemos con tu caso 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-25",
@@ -269,7 +296,9 @@
   "imagen": "avisos/2027-01-25_aviso-duarte-historia.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-27",
@@ -282,12 +311,13 @@
    "La aseguradora cubre el resto, según tu póliza",
    "A mayor deducible, menor suele ser la prima"
   ],
-  "texto": "Una palabra que conviene entender antes de firmar 💡\n\nEl deducible es el monto que asumes tú en cada reclamación; la aseguradora responde por el resto, según las condiciones de tu póliza. Elegirlo bien es clave para que tu seguro se ajuste a tu presupuesto.\n\n¿Dudas con tu póliza? Escríbenos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
+  "texto": "Un ejemplo para verlo claro 💡\n\nImagina que tu deducible es de RD$10,000 y tienes un daño cubierto de RD$50,000. Tú pagas los primeros RD$10,000 y la aseguradora el resto, según las condiciones de tu póliza. (Montos solo de ejemplo.)\n\nDos cosas que muchas personas no saben:\n• Una misma póliza puede tener deducibles distintos según la cobertura: choque, robo o cristales.\n• A veces el deducible se expresa como un porcentaje con un monto mínimo.\n\nLo encuentras en las condiciones de tu póliza. ¿No lo ubicas? Envíanos una foto y te lo señalamos 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #TipsDeSeguros #CorredorDeSeguros #LaVega",
   "id": "2027-01-27_educa",
   "imagen": "2027-01-27_educa.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-28",
@@ -300,12 +330,13 @@
    "Opciones según tu etapa de vida",
    "Te explicamos cada plan con claridad"
   ],
-  "texto": "Pensar en el futuro es un acto de amor ❤️\n\nUn seguro de vida ayuda a que tu familia tenga respaldo económico si llega un imprevisto. Hay planes para distintas etapas y presupuestos: te ayudamos a entenderlos y a elegir.\n\nEscríbenos y conversemos sin compromiso 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeVida #CorredorDeSeguros #LaVega",
+  "texto": "¿Cuánta protección necesitas? Empieza por estas preguntas ❤️\n\n• ¿Quiénes dependen de tus ingresos?\n• ¿Qué deudas quedarían pendientes, como una hipoteca o un préstamo?\n• ¿Qué metas quieres asegurar, como los estudios de tus hijos?\n\nY un detalle importante: confirma que tus beneficiarios estén bien designados y que alguien de confianza sepa que la póliza existe.\n\nEscríbenos y lo conversamos sin compromiso 💬\n\nAplican términos y condiciones. La emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #SeguroDeVida #CorredorDeSeguros #LaVega",
   "id": "2027-01-28_protege",
   "imagen": "2027-01-28_protege.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-30",
@@ -314,12 +345,13 @@
   "eyebrow": "Estamos para ti",
   "titulo": "Tu tranquilidad, bajo nuestro paraguas.",
   "sub": "Av. García Godoy #89, La Vega · 809-573-6655",
-  "texto": "Ya sea para cotizar, renovar o resolver una duda, aquí estamos.\n\n📍 Av. García Godoy #89, La Vega\n📞 809-573-6655\n🌐 clafemar.com\n\nEscríbenos por mensaje directo o WhatsApp 💬\n\n#Clafemar #CorredorDeSeguros #LaVega",
+  "texto": "Enero se va, pero si te quedó pendiente revisar tus pólizas, todavía estás a tiempo 🗓️\n\nElige la vía que te quede más cómoda:\n• WhatsApp 809-573-6655: cotizaciones, documentos y dudas rápidas\n• Llamada al mismo número: si tienes un accidente, a cualquier hora\n• Correo: clafemar@gmail.com\n• Oficina: Av. García Godoy #89, La Vega, para conversar en persona\n\n#Clafemar #CorredorDeSeguros #LaVega",
   "id": "2027-01-30_conecta",
   "imagen": "2027-01-30_conecta.jpg",
   "aprobado": true,
   "aprobado_por": "Gerencia General",
-  "aprobado_el": "2026-12-08"
+  "aprobado_el": "2026-12-08",
+  "texto_aprobado_el": "2026-12-21"
  },
  {
   "fecha": "2027-01-31",
@@ -329,6 +361,8 @@
   "imagen": "historias/2027-01-31_1_cierre-del-mes.jpg",
   "texto": "",
   "facebook": true,
-  "aprobado": false
+  "aprobado": true,
+  "aprobado_por": "Gerencia General",
+  "aprobado_el": "2026-12-21"
  }
 ]

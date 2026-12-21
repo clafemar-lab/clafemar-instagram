@@ -7,16 +7,69 @@
    "eb": "Enero en orden",
    "claro": true,
    "slides": [
-    {"k": "portada", "t": "Tu agenda de seguros 2027", "s": "Qué revisar en cada momento del año", "ic": "documento"},
-    {"k": "punto", "n": "01", "eb": "Enero", "t": "Revisa todas tus pólizas", "s": "Fechas de vencimiento, datos personales y beneficiarios al día.", "ic": "documento"},
-    {"k": "punto", "n": "02", "eb": "Al renovar el marbete", "t": "Revisa tu seguro de vehículo", "s": "Confirma que esté vigente y que cubra lo que necesitas.", "ic": "auto"},
-    {"k": "punto", "n": "03", "eb": "Antes de cada viaje", "t": "Contrata tu seguro de viaje", "s": "Verifica las coberturas médicas y de equipaje antes de salir.", "ic": "avion"},
-    {"k": "punto", "n": "04", "eb": "Inicio de clases", "t": "Revisa la salud de tus hijos", "s": "Que su plan de salud esté al día antes de volver a las aulas.", "ic": "familia"},
-    {"k": "punto", "n": "05", "eb": "De junio a noviembre", "t": "Temporada ciclónica", "s": "Revisa qué cubre tu seguro de hogar ante fenómenos naturales.", "ic": "casa"},
-    {"k": "punto", "n": "06", "eb": "En cada vencimiento", "t": "Renueva a tiempo", "s": "Anota cada fecha en tu calendario con un mes de antelación.", "ic": "reloj"},
-    {"k": "cierre", "eb": "Enero en orden", "t": "Pide tu calendario de vencimientos", "tam": 88, "s": "Escríbenos <b>AGENDA</b> por WhatsApp y te lo enviamos."}
+    {
+     "k": "portada",
+     "t": "Tu agenda de seguros 2027",
+     "s": "Qué revisar en cada momento del año",
+     "ic": "documento"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "eb": "Enero",
+     "t": "Revisa todas tus pólizas",
+     "s": "Fechas de vencimiento, datos personales y beneficiarios al día.",
+     "ic": "documento"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "eb": "Al renovar el marbete",
+     "t": "Revisa tu seguro de vehículo",
+     "s": "Confirma que esté vigente y que cubra lo que necesitas.",
+     "ic": "auto"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "eb": "Antes de cada viaje",
+     "t": "Contrata tu seguro de viaje",
+     "s": "Verifica las coberturas médicas y de equipaje antes de salir.",
+     "ic": "avion"
+    },
+    {
+     "k": "punto",
+     "n": "04",
+     "eb": "Inicio de clases",
+     "t": "Revisa la salud de tus hijos",
+     "s": "Que su plan de salud esté al día antes de volver a las aulas.",
+     "ic": "familia"
+    },
+    {
+     "k": "punto",
+     "n": "05",
+     "eb": "De junio a noviembre",
+     "t": "Temporada ciclónica",
+     "s": "Revisa qué cubre tu seguro de hogar ante fenómenos naturales.",
+     "ic": "casa"
+    },
+    {
+     "k": "punto",
+     "n": "06",
+     "eb": "En cada vencimiento",
+     "t": "Renueva a tiempo",
+     "s": "Anota cada fecha en tu calendario con un mes de antelación.",
+     "ic": "reloj"
+    },
+    {
+     "k": "cierre",
+     "eb": "Enero en orden",
+     "t": "Pide tu calendario de vencimientos",
+     "tam": 88,
+     "s": "Escríbenos <b>AGENDA</b> por WhatsApp y te lo enviamos."
+    }
    ],
-   "texto": "Tu agenda de seguros 2027 📅\n\nCada momento del año tiene algo que revisar:\n\n• Enero: todas tus pólizas, con fechas de vencimiento, datos y beneficiarios al día.\n• Al renovar el marbete: tu seguro de vehículo.\n• Antes de cada viaje: tu seguro de viaje.\n• Inicio de clases: el plan de salud de tus hijos.\n• De junio a noviembre, temporada ciclónica: tu seguro de hogar.\n• En cada vencimiento: renueva a tiempo.\n\n¿Quieres un calendario para anotar tus vencimientos? Escríbenos AGENDA por WhatsApp al 809-573-6655 y te lo enviamos 💬\n\nGuárdalo para tenerlo a mano todo el año.\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
+   "texto": "Un calendario solo funciona si te avisa a tiempo 📅\n\nTres ideas para que este no se quede en el olvido:\n• Pon una alarma en tu teléfono un mes antes de cada vencimiento.\n• Si pagas en cuotas, agrega un recordatorio unos días antes de cada pago.\n• Cuando llegue la renovación, léela antes de pagar: las condiciones o las sumas aseguradas pueden cambiar de un año a otro.\n\nEscríbenos AGENDA por WhatsApp al 809-573-6655 y te enviamos una plantilla para anotar todas tus pólizas en una sola hoja 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
   },
   {
    "id": "ordena-tus-documentos",
@@ -25,35 +78,219 @@
    "eb": "Enero en orden",
    "claro": true,
    "slides": [
-    {"k": "portada", "t": "Ordena tus documentos de seguro", "s": "5 pasos para tenerlo todo a mano", "ic": "documento"},
-    {"k": "punto", "n": "01", "t": "Una carpeta física y una digital", "s": "Guarda en ambas tus pólizas y cada renovación.", "ic": "documento"},
-    {"k": "punto", "n": "02", "t": "Fotografía tus carnés", "s": "Los de vehículo y salud, siempre en tu teléfono.", "ic": "camara"},
-    {"k": "punto", "n": "03", "t": "Anota los números de asistencia", "s": "El de tu aseguradora y el de Clafemar: 809&#8209;573&#8209;6655.", "ic": "tel24"},
-    {"k": "punto", "n": "04", "t": "Apunta las fechas de pago", "s": "Si pagas en cuotas, anota cada fecha en tu calendario.", "ic": "reloj"},
-    {"k": "punto", "n": "05", "t": "Cuéntale a tu familia", "s": "Que alguien de confianza sepa dónde está todo.", "ic": "familia"},
-    {"k": "cierre", "eb": "Enero en orden", "t": "¿Te ayudamos a organizarlo?", "s": "Escríbenos y revisamos tus pólizas contigo."}
+    {
+     "k": "portada",
+     "t": "Ordena tus documentos de seguro",
+     "s": "5 pasos para tenerlo todo a mano",
+     "ic": "documento"
+    },
+    {
+     "k": "punto",
+     "n": "01",
+     "t": "Una carpeta física y una digital",
+     "s": "Guarda en ambas tus pólizas y cada renovación.",
+     "ic": "documento"
+    },
+    {
+     "k": "punto",
+     "n": "02",
+     "t": "Fotografía tus carnés",
+     "s": "Los de vehículo y salud, siempre en tu teléfono.",
+     "ic": "camara"
+    },
+    {
+     "k": "punto",
+     "n": "03",
+     "t": "Anota los números de asistencia",
+     "s": "El de tu aseguradora y el de Clafemar: 809&#8209;573&#8209;6655.",
+     "ic": "tel24"
+    },
+    {
+     "k": "punto",
+     "n": "04",
+     "t": "Apunta las fechas de pago",
+     "s": "Si pagas en cuotas, anota cada fecha en tu calendario.",
+     "ic": "reloj"
+    },
+    {
+     "k": "punto",
+     "n": "05",
+     "t": "Cuéntale a tu familia",
+     "s": "Que alguien de confianza sepa dónde está todo.",
+     "ic": "familia"
+    },
+    {
+     "k": "cierre",
+     "eb": "Enero en orden",
+     "t": "¿Te ayudamos a organizarlo?",
+     "s": "Escríbenos y revisamos tus pólizas contigo."
+    }
    ],
-   "texto": "Ordena tus documentos de seguro en 5 pasos 🗂️\n\n1. Ten una carpeta física y una digital con tus pólizas y cada renovación.\n2. Fotografía tus carnés de vehículo y de salud para tenerlos en el teléfono.\n3. Anota los números de asistencia: el de tu aseguradora y el de Clafemar, 809-573-6655.\n4. Apunta las fechas de pago, sobre todo si pagas en cuotas.\n5. Cuéntale a alguien de tu familia dónde está todo.\n\nCuando llega una emergencia, tener todo a mano ahorra tiempo y preocupaciones.\n\n¿Te ayudamos a organizarlo? Escríbenos por mensaje directo o WhatsApp 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
+   "texto": "Para tu carpeta digital, tres trucos 🗂️\n\n• Ponle a cada archivo un nombre fácil de encontrar, por ejemplo: «Vehículo – póliza 2027».\n• Guárdala en una nube que alguien de tu familia también pueda abrir.\n• No botes enseguida las pólizas anteriores: una reclamación puede referirse a algo que pasó cuando todavía estaban vigentes.\n\n¿Te ayudamos a organizarlo? Escríbenos y revisamos tus pólizas contigo 💬\n\nLa emisión de la póliza y el monto de la prima quedan sujetos a las políticas de suscripción de la aseguradora.\n\n#Clafemar #CorredorDeSeguros #EneroEnOrden #LaVega"
   }
  ],
  "historias": [
-  {"fecha": "2027-01-03", "orden": "1", "nombre": "Encuesta de metas", "eb": "Enero en orden", "t": "¿Tus metas 2027 incluyen revisar tus seguros?", "tam": 80, "hueco": "Encuesta aquí", "hy": 1180, "auto": false, "hora_manual": "19:30",
-   "titulo_manual": "Encuesta de metas 2027", "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Todavía no."},
-  {"fecha": "2027-01-05", "orden": "1", "nombre": "Encuesta de vencimiento", "eb": "Enero en orden", "t": "¿Sabes cuándo vence tu seguro de vehículo?", "tam": 80, "hueco": "Encuesta aquí", "hy": 1180, "auto": false, "hora_manual": "19:30",
-   "titulo_manual": "Encuesta: ¿cuándo vence tu seguro de vehículo?", "instrucciones": "Sube esta historia con el sticker de encuesta de tres opciones: Sí / No / Ni idea. A quien vote «No» o «Ni idea», escríbele por mensaje directo y ofrécele revisarlo."},
-  {"fecha": "2027-01-09", "orden": "1", "nombre": "Anuncio del reel", "eb": "Mañana en el feed", "t": "Tu checklist de seguros de enero", "it": 1, "s": "En 30 segundos", "ic": "documento", "icy": 1140, "auto": true, "hora": "19:00"},
-  {"fecha": "2027-01-10", "orden": "1", "nombre": "Anuncio del carrusel", "eb": "Mañana en el feed", "t": "Tu agenda de seguros 2027", "it": 1, "s": "Qué revisar en cada momento del año", "ic": "reloj", "icy": 1140, "auto": true, "hora": "20:30"},
-  {"fecha": "2027-01-11", "orden": "1", "nombre": "Pide tu plantilla", "eb": "Enero en orden", "t": "¿Quieres tu calendario de vencimientos 2027?", "tam": 80, "s": "Te lo enviamos por WhatsApp", "hueco": "Sticker de enlace aquí", "hy": 1180, "auto": false, "hora_manual": "10:00",
-   "titulo_manual": "Pide tu plantilla (enlace a WhatsApp)", "instrucciones": "Primero comparte en historia el carrusel de las 9:00 a. m. Luego sube esta con el sticker de enlace wa.me/18095736655?text=AGENDA y el texto «Pide tu plantilla»."},
-  {"fecha": "2027-01-13", "orden": "1", "nombre": "Caja de preguntas", "eb": "Enero en orden", "t": "¿Qué duda tienes sobre tu póliza?", "tam": 84, "hueco": "Caja de preguntas aquí", "hy": 1180, "auto": false, "hora_manual": "10:00",
-   "titulo_manual": "Caja de preguntas sobre pólizas", "instrucciones": "Sube esta historia con la caja de preguntas. Se reciben hasta el lunes 18; las respuestas salen el miércoles 20."},
-  {"fecha": "2027-01-17", "orden": "1", "nombre": "Anuncio del carrusel", "eb": "Mañana en el feed", "t": "Ordena tus documentos de seguro", "it": 1, "s": "5 pasos para tenerlo todo a mano", "ic": "documento", "icy": 1140, "auto": true, "hora": "19:00"},
-  {"fecha": "2027-01-20", "orden": "1", "nombre": "Portada de respuestas", "eb": "Enero en orden", "t": "Tus preguntas, <i>nuestras respuestas</i>", "ic": "chat", "icy": 1100, "auto": true, "hora": "12:37"},
-  {"fecha": "2027-01-20", "orden": "2", "nombre": "Fondo para cada respuesta", "eb": "Respondemos", "t": "&nbsp;", "s": "", "hueco": "Pegue aquí la pregunta y escriba la respuesta", "hy": 800, "auto": false, "hora_manual": "13:00",
-   "titulo_manual": "Respuestas de la caja de preguntas", "instrucciones": "Después de la portada de las 12:37, sube esta imagen una vez por cada pregunta: pega la pregunta con «Compartir» y escribe la respuesta debajo. Sin precios ni montos."},
-  {"fecha": "2027-01-23", "orden": "1", "nombre": "Anuncio del reel", "eb": "Mañana en el feed", "t": "¿Pago anual o en cuotas?", "it": 1, "s": "Planifica tus pagos del año", "ic": "calcular", "icy": 1140, "auto": true, "hora": "19:00"},
-  {"fecha": "2027-01-29", "orden": "1", "nombre": "Encuesta de cierre", "eb": "Enero en orden", "t": "¿Cumpliste tu checklist de enero?", "tam": 84, "hueco": "Encuesta aquí", "hy": 1180, "auto": false, "hora_manual": "12:30",
-   "titulo_manual": "Encuesta: ¿cumpliste tu checklist?", "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Me falta poco / No. A quien vote «Me falta poco» o «No», escríbele y ofrécele ayuda."},
-  {"fecha": "2027-01-31", "orden": "1", "nombre": "Cierre del mes", "eb": "Enero en orden", "t": "Gracias por empezar el año con nosotros", "it": 1, "tam": 88, "s": "¿Te faltó revisar alguna póliza? Escríbenos.", "wa": 1, "auto": true, "hora": "19:00"}
- ]
+  {
+   "fecha": "2027-01-03",
+   "orden": "1",
+   "nombre": "Encuesta de metas",
+   "eb": "Enero en orden",
+   "t": "¿Tus metas 2027 incluyen revisar tus seguros?",
+   "tam": 80,
+   "hueco": "Encuesta aquí",
+   "hy": 1180,
+   "auto": false,
+   "hora_manual": "19:30",
+   "titulo_manual": "Encuesta de metas 2027",
+   "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Todavía no."
+  },
+  {
+   "fecha": "2027-01-05",
+   "orden": "1",
+   "nombre": "Encuesta de vencimiento",
+   "eb": "Enero en orden",
+   "t": "¿Sabes cuándo vence tu seguro de vehículo?",
+   "tam": 80,
+   "hueco": "Encuesta aquí",
+   "hy": 1180,
+   "auto": false,
+   "hora_manual": "19:30",
+   "titulo_manual": "Encuesta: ¿cuándo vence tu seguro de vehículo?",
+   "instrucciones": "Sube esta historia con el sticker de encuesta de tres opciones: Sí / No / Ni idea. A quien vote «No» o «Ni idea», escríbele por mensaje directo y ofrécele revisarlo."
+  },
+  {
+   "fecha": "2027-01-09",
+   "orden": "1",
+   "nombre": "Anuncio del reel",
+   "eb": "Mañana en el feed",
+   "t": "Tu checklist de seguros de enero",
+   "it": 1,
+   "s": "En 30 segundos",
+   "ic": "documento",
+   "icy": 1140,
+   "auto": true,
+   "hora": "19:00"
+  },
+  {
+   "fecha": "2027-01-10",
+   "orden": "1",
+   "nombre": "Anuncio del carrusel",
+   "eb": "Mañana en el feed",
+   "t": "Tu agenda de seguros 2027",
+   "it": 1,
+   "s": "Qué revisar en cada momento del año",
+   "ic": "reloj",
+   "icy": 1140,
+   "auto": true,
+   "hora": "20:30"
+  },
+  {
+   "fecha": "2027-01-11",
+   "orden": "1",
+   "nombre": "Pide tu plantilla",
+   "eb": "Enero en orden",
+   "t": "¿Quieres tu calendario de vencimientos 2027?",
+   "tam": 80,
+   "s": "Te lo enviamos por WhatsApp",
+   "hueco": "Sticker de enlace aquí",
+   "hy": 1180,
+   "auto": false,
+   "hora_manual": "10:00",
+   "titulo_manual": "Pide tu plantilla (enlace a WhatsApp)",
+   "instrucciones": "Primero comparte en historia el carrusel de las 9:00 a. m. Luego sube esta con el sticker de enlace wa.me/18095736655?text=AGENDA y el texto «Pide tu plantilla»."
+  },
+  {
+   "fecha": "2027-01-13",
+   "orden": "1",
+   "nombre": "Caja de preguntas",
+   "eb": "Enero en orden",
+   "t": "¿Qué duda tienes sobre tu póliza?",
+   "tam": 84,
+   "hueco": "Caja de preguntas aquí",
+   "hy": 1180,
+   "auto": false,
+   "hora_manual": "10:00",
+   "titulo_manual": "Caja de preguntas sobre pólizas",
+   "instrucciones": "Sube esta historia con la caja de preguntas. Se reciben hasta el lunes 18; las respuestas salen el miércoles 20."
+  },
+  {
+   "fecha": "2027-01-17",
+   "orden": "1",
+   "nombre": "Anuncio del carrusel",
+   "eb": "Mañana en el feed",
+   "t": "Ordena tus documentos de seguro",
+   "it": 1,
+   "s": "5 pasos para tenerlo todo a mano",
+   "ic": "documento",
+   "icy": 1140,
+   "auto": true,
+   "hora": "19:00"
+  },
+  {
+   "fecha": "2027-01-20",
+   "orden": "1",
+   "nombre": "Portada de respuestas",
+   "eb": "Enero en orden",
+   "t": "Tus preguntas, <i>nuestras respuestas</i>",
+   "ic": "chat",
+   "icy": 1100,
+   "auto": true,
+   "hora": "12:37"
+  },
+  {
+   "fecha": "2027-01-20",
+   "orden": "2",
+   "nombre": "Fondo para cada respuesta",
+   "eb": "Respondemos",
+   "t": "&nbsp;",
+   "s": "",
+   "hueco": "Pegue aquí la pregunta y escriba la respuesta",
+   "hy": 800,
+   "auto": false,
+   "hora_manual": "13:00",
+   "titulo_manual": "Respuestas de la caja de preguntas",
+   "instrucciones": "Después de la portada de las 12:37, sube esta imagen una vez por cada pregunta: pega la pregunta con «Compartir» y escribe la respuesta debajo. Sin precios ni montos."
+  },
+  {
+   "fecha": "2027-01-23",
+   "orden": "1",
+   "nombre": "Anuncio del reel",
+   "eb": "Mañana en el feed",
+   "t": "¿Pago anual o en cuotas?",
+   "it": 1,
+   "s": "Planifica tus pagos del año",
+   "ic": "calcular",
+   "icy": 1140,
+   "auto": true,
+   "hora": "19:00"
+  },
+  {
+   "fecha": "2027-01-29",
+   "orden": "1",
+   "nombre": "Encuesta de cierre",
+   "eb": "Enero en orden",
+   "t": "¿Cumpliste tu checklist de enero?",
+   "tam": 84,
+   "hueco": "Encuesta aquí",
+   "hy": 1180,
+   "auto": false,
+   "hora_manual": "12:30",
+   "titulo_manual": "Encuesta: ¿cumpliste tu checklist?",
+   "instrucciones": "Sube esta historia con el sticker de encuesta: Sí / Me falta poco / No. A quien vote «Me falta poco» o «No», escríbele y ofrécele ayuda."
+  },
+  {
+   "fecha": "2027-01-31",
+   "orden": "1",
+   "nombre": "Cierre del mes",
+   "eb": "Enero en orden",
+   "t": "Gracias por empezar el año con nosotros",
+   "it": 1,
+   "tam": 88,
+   "s": "¿Te faltó revisar alguna póliza? Escríbenos.",
+   "wa": 1,
+   "auto": true,
+   "hora": "19:00"
+  }
+ ],
+ "manuales_aprobadas": true
 }

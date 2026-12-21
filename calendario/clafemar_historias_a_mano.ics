@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-09-1@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261209T233000Z
 DTEND:20261209T234500Z
 SUMMARY:Instagram · #1 Encuesta de viaje
@@ -35,7 +35,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-10-2@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261210T233000Z
 DTEND:20261210T234500Z
 SUMMARY:Instagram · #2 Quiz tarjeta y seguro de viaje
@@ -61,7 +61,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-11-5@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261211T163000Z
 DTEND:20261211T164500Z
 SUMMARY:Instagram · #5 Oficina y enlace a WhatsApp
@@ -88,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-12-7@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261212T140000Z
 DTEND:20261212T141500Z
 SUMMARY:Instagram · #7 Caja de preguntas (vehículo)
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-15-10@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261215T170000Z
 DTEND:20261215T171500Z
 SUMMARY:Instagram · #10 Respuestas a la caja de preguntas
@@ -140,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-15-11@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261215T233000Z
 DTEND:20261215T234500Z
 SUMMARY:Instagram · #11 Encuesta de vida
@@ -164,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-16-13@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261216T163000Z
 DTEND:20261216T164500Z
 SUMMARY:Instagram · #13 Mito o realidad
@@ -189,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-18-17@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261218T163000Z
 DTEND:20261218T164500Z
 SUMMARY:Instagram · #17 Compartir carrusel diáspora
@@ -215,7 +215,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-19-18@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261219T140000Z
 DTEND:20261219T141500Z
 SUMMARY:Instagram · #18 Encuesta casa sola
@@ -240,7 +240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-22-22@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261222T140000Z
 DTEND:20261222T141500Z
 SUMMARY:Instagram · #22 Encuesta mascotas
@@ -265,7 +265,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clafemar-manual-2026-12-24-25@clafemar
-DTSTAMP:20261209T174535Z
+DTSTAMP:20261221T145214Z
 DTSTART:20261224T150000Z
 DTEND:20261224T151500Z
 SUMMARY:Instagram · #25 Brindis y caja de preguntas
@@ -286,6 +286,156 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT5M
 DESCRIPTION:En 5 minutos: #25 Brindis y caja de preguntas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-03-1@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270103T233000Z
+DTEND:20270103T234500Z
+SUMMARY:Instagram · Encuesta de metas 2027
+DESCRIPTION:Sube esta historia con el sticker de encuesta: Sí / Todavía
+  no.\n\nImagen: https://raw.githubusercontent.com/clafemar-lab/clafemar-i
+ nstagram/main/programados/2027-01/historias/2027-01-03_1_encuesta-de-meta
+ s.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-03_1_encuesta-de-metas.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Encuesta de metas 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Encuesta de metas 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-05-1@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270105T233000Z
+DTEND:20270105T234500Z
+SUMMARY:Instagram · Encuesta: ¿cuándo vence tu seguro de vehículo?
+DESCRIPTION:Sube esta historia con el sticker de encuesta de tres opcione
+ s: Sí / No / Ni idea. A quien vote «No» o «Ni idea»\, escríbele por
+  mensaje directo y ofrécele revisarlo.\n\nImagen: https://raw.githubuser
+ content.com/clafemar-lab/clafemar-instagram/main/programados/2027-01/hist
+ orias/2027-01-05_1_encuesta-de-vencimiento.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-05_1_encuesta-de-vencimiento.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Encuesta: ¿cuándo vence tu seguro de vehículo?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Encuesta: ¿cuándo vence tu seguro de vehícul
+ o?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-11-1@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270111T140000Z
+DTEND:20270111T141500Z
+SUMMARY:Instagram · Pide tu plantilla (enlace a WhatsApp)
+DESCRIPTION:Primero comparte en historia el carrusel de las 9:00 a. m. Lu
+ ego sube esta con el sticker de enlace wa.me/18095736655?text=AGENDA y el
+  texto «Pide tu plantilla».\n\nImagen: https://raw.githubusercontent.co
+ m/clafemar-lab/clafemar-instagram/main/programados/2027-01/historias/2027
+ -01-11_1_pide-tu-plantilla.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-11_1_pide-tu-plantilla.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Pide tu plantilla (enlace a WhatsApp)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Pide tu plantilla (enlace a WhatsApp)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-13-1@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270113T140000Z
+DTEND:20270113T141500Z
+SUMMARY:Instagram · Caja de preguntas sobre pólizas
+DESCRIPTION:Sube esta historia con la caja de preguntas. Se reciben hasta
+  el lunes 18\; las respuestas salen el miércoles 20.\n\nImagen: https://
+ raw.githubusercontent.com/clafemar-lab/clafemar-instagram/main/programado
+ s/2027-01/historias/2027-01-13_1_caja-de-preguntas.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-13_1_caja-de-preguntas.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Caja de preguntas sobre pólizas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Caja de preguntas sobre pólizas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-20-2@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270120T170000Z
+DTEND:20270120T171500Z
+SUMMARY:Instagram · Respuestas de la caja de preguntas
+DESCRIPTION:Después de la portada de las 12:37\, sube esta imagen una ve
+ z por cada pregunta: pega la pregunta con «Compartir» y escribe la resp
+ uesta debajo. Sin precios ni montos.\n\nImagen: https://raw.githubusercon
+ tent.com/clafemar-lab/clafemar-instagram/main/programados/2027-01/histori
+ as/2027-01-20_2_fondo-para-cada-respuesta.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-20_2_fondo-para-cada-respuesta.jp
+ g
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Respuestas de la caja de preguntas
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Respuestas de la caja de preguntas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clafemar-manual-2027-01-29-1@clafemar
+DTSTAMP:20261221T145214Z
+DTSTART:20270129T163000Z
+DTEND:20270129T164500Z
+SUMMARY:Instagram · Encuesta: ¿cumpliste tu checklist?
+DESCRIPTION:Sube esta historia con el sticker de encuesta: Sí / Me falta
+  poco / No. A quien vote «Me falta poco» o «No»\, escríbele y ofréc
+ ele ayuda.\n\nImagen: https://raw.githubusercontent.com/clafemar-lab/claf
+ emar-instagram/main/programados/2027-01/historias/2027-01-29_1_encuesta-d
+ e-cierre.jpg
+LOCATION:Instagram @clafemar
+URL:https://raw.githubusercontent.com/clafemar-lab/clafemar-instagram/mai
+ n/programados/2027-01/historias/2027-01-29_1_encuesta-de-cierre.jpg
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:En 1 hora: Encuesta: ¿cumpliste tu checklist?
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT5M
+DESCRIPTION:En 5 minutos: Encuesta: ¿cumpliste tu checklist?
 END:VALARM
 END:VEVENT
 END:VCALENDAR
