@@ -9,6 +9,7 @@ Generar (salida en programados/2027-01/):
   node programados/enero/generar_reels.js    reels MP4 y portadas
   node programados/avisos/generar.js         aviso de oficina cerrada del lunes 25 (avisos.json)
   node programados/enero/agenda/generar_agenda.js   plantilla AGENDA en PDF y JPG
+  agenda/Clafemar_calendario_de_vencimientos_2027.docx  versión Word (la genera el portal: cartera/agenda.py)
 
 Las piezas nuevas entran con "aprobado": false. Las 12 semanales ya aprobadas no se tocan
 (solo se les fijó la hora 09:00 por decisión de la gerencia).
