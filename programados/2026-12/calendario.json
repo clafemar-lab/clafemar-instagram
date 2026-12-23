@@ -194,7 +194,7 @@
  },
  {
   "fecha": "2026-12-24",
-  "hora": "09:00",
+  "hora": "08:30",
   "id": "historia-24-5",
   "tipo": "historia",
   "imagen": "historias/2026-12-24_5_horario-y-mensaje.jpg",
@@ -204,7 +204,7 @@
  },
  {
   "fecha": "2026-12-24",
-  "hora": "09:00",
+  "hora": "12:00",
   "id": "aviso-navidad-historia",
   "tipo": "historia",
   "imagen": "avisos/2026-12-24_aviso-navidad-historia.jpg",
