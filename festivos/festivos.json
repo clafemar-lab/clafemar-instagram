@@ -1,6 +1,7 @@
 [
  {
   "id": "ano-nuevo",
+  "arte_propio": {"2027": "programados/temporada/generar.js"},
   "categoria": "celebracion",
   "mes": 1,
   "dia": 1,

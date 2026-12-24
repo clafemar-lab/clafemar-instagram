@@ -27,7 +27,9 @@ function pagina(d){
   await p.evaluate(src=>{document.getElementById('root').innerHTML=eval('('+src+')')},`(${pagina.toString()})(${JSON.stringify(d)})`);
   await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(200);
   const mes=d.fecha.slice(0,7),dir=path.join(__dirname,'..',mes,'avisos');fs.mkdirSync(dir,{recursive:true});
-  const f=`${d.fecha}_${d.id}.jpg`;await p.screenshot({path:path.join(dir,f),type:'jpeg',quality:93});
+  const f=`${d.fecha}_${d.id}.jpg`;
+  if(d.arte_propio&&fs.existsSync(path.join(dir,f))) console.log(`imagen conservada: ${f} (se genera con ${d.arte_propio})`);
+  else await p.screenshot({path:path.join(dir,f),type:'jpeg',quality:93});
   (porMes[mes]=porMes[mes]||[]).push(h?{fecha:d.fecha,hora:d.hora,id:d.id,tipo:'historia',imagen:`avisos/${f}`,texto:'',facebook:true,aprobado:false}
    :{fecha:d.fecha,hora:d.hora,id:d.id,imagen:`avisos/${f}`,texto:d.texto,facebook:true,aprobado:false});
   console.log('ok',d.id);}

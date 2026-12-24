@@ -1,6 +1,6 @@
 // Piezas con el logo 2027: historia del 31 de diciembre de 2026 y post del 1 de enero de 2027.
 // Conserva nombres, textos, horas y aprobaciones. Las demás piezas usan el logo normal.
-// Si se vuelve a correr festivos/generar.js 2027, hay que correr este después.
+// Los otros generadores no tocan estas dos imágenes (marcadas con "arte_propio").
 // Uso: node programados/temporada/generar.js
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const D=path.join(__dirname,'..'),R=path.join(D,'..'),SAL=process.env.SALIDA;

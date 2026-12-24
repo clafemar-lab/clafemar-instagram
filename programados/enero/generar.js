@@ -21,7 +21,7 @@ const slug=s=>s.normalize('NFD').replace(/[^\w ]/g,'').trim().toLowerCase().repl
  const R=JSON.parse(fs.readFileSync(path.join(__dirname,'reels.json'),'utf8'));
  for(const r of R) cal.push({fecha:r.fecha,hora:r.hora,id:r.id,tipo:'reel',video:`reels/${r.fecha}_${r.id}.mp4`,portada:`reels/${r.fecha}_${r.id}_portada.jpg`,texto:r.texto,facebook:true,aprobado:false});
  const cf=path.join(out,'calendario.json'),viejo=fs.existsSync(cf)?JSON.parse(fs.readFileSync(cf,'utf8')):[];
- for(const c of cal){const v=viejo.find(x=>x.id===c.id);if(v) c.aprobado=v.aprobado;}
+ for(const c of cal){const v=viejo.find(x=>x.id===c.id);if(v) for(const k in v) if(k.startsWith('aprobado')) c[k]=v[k];}
  const otros=viejo.filter(x=>!cal.find(c=>c.id===x.id));
  fs.writeFileSync(cf,JSON.stringify([...otros,...cal].sort((a,b)=>(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||''))||a.id.localeCompare(b.id)),null,1)+'\n');
  fs.writeFileSync(path.join(out,P.manuales_aprobadas?'manuales.json':'manuales_pendientes.json'),JSON.stringify({manuales:man},null,1)+'\n');

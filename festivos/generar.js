@@ -1,4 +1,6 @@
 // Genera las imágenes y textos de los posts festivos de un año.
+// Lo ya corregido no se pisa: conserva los textos del calendario existente (con --textos los rehace)
+// y no toca las imágenes marcadas con "arte_propio" para ese año en festivos.json.
 // Uso: node festivos/generar.js 2027  -> crea publicaciones/2027/*.jpg y publicaciones/2027/calendario.json
 const fs=require('fs'), path=require('path'), {chromium}=require('playwright');
 const anio=parseInt(process.argv[2]||new Date().getFullYear(),10);
@@ -10,6 +12,7 @@ const fill=(s,v)=>s.replace(/\{anio\}/g,v.anio).replace(/\{n\}/g,v.n);
   const fest=JSON.parse(fs.readFileSync(path.join(dir,'festivos.json'),'utf8'));
   const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:1});
   await p.goto('file://'+path.join(dir,'plantilla.html')); await p.evaluate(()=>document.fonts.ready);
+  const cf=path.join(out,'calendario.json'), previo=fs.existsSync(cf)&&!process.argv.includes('--textos')?JSON.parse(fs.readFileSync(cf,'utf8')):[];
   const cal=[];
   for(const f of fest){
     let fecha;
@@ -22,8 +25,12 @@ const fill=(s,v)=>s.replace(/\{anio\}/g,v.anio).replace(/\{n\}/g,v.n);
     await p.evaluate(d=>render(d),datos); await p.evaluate(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=r))));
     await p.evaluate(()=>document.fonts.ready);
     const iso=fecha.toISOString().slice(0,10), archivo=`${iso}_${f.id}.jpg`;
-    await (await p.$('#post')).screenshot({path:path.join(out,archivo),type:'jpeg',quality:92});
-    cal.push({fecha:iso,id:f.id,categoria:f.categoria,imagen:archivo,texto:fill(f.caption,v)+'\n\n'+f.hashtags});
+    const propio=f.arte_propio&&f.arte_propio[anio];
+    if(propio&&fs.existsSync(path.join(out,archivo))) console.log(`imagen conservada: ${archivo} (se genera con ${propio})`);
+    else await (await p.$('#post')).screenshot({path:path.join(out,archivo),type:'jpeg',quality:92});
+    const texto=fill(f.caption,v)+'\n\n'+f.hashtags, viejo=previo.find(x=>x.id===f.id&&x.fecha===iso);
+    if(viejo&&viejo.texto!==texto) console.log(`texto conservado: ${iso} ${f.id}`);
+    cal.push({...viejo,fecha:iso,id:f.id,categoria:f.categoria,imagen:archivo,texto:viejo?viejo.texto:texto});
   }
   await b.close();
   cal.sort((a,b)=>a.fecha.localeCompare(b.fecha));

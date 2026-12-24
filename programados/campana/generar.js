@@ -22,7 +22,7 @@ const hdir=path.join(out,'historias'); fs.mkdirSync(hdir,{recursive:true});
  const R=JSON.parse(fs.readFileSync(path.join(__dirname,'reels.json'),'utf8'));
  for(const r of R) cal.push({fecha:r.fecha,hora:r.hora,id:r.id,tipo:'reel',video:`reels/${r.fecha}_${r.id}.mp4`,portada:`reels/${r.fecha}_${r.id}_portada.jpg`,texto:r.texto,facebook:true,aprobado:false});
  const viejo=fs.existsSync(path.join(out,'calendario.json'))?JSON.parse(fs.readFileSync(path.join(out,'calendario.json'),'utf8')):[];
- for(const c of cal){const v=viejo.find(x=>x.id===c.id);if(v){c.aprobado=v.aprobado;}}
+ for(const c of cal){const v=viejo.find(x=>x.id===c.id);if(v) for(const k in v) if(k.startsWith('aprobado')) c[k]=v[k];}
  const otros=viejo.filter(x=>!cal.find(c=>c.id===x.id));
  fs.writeFileSync(path.join(out,'calendario.json'),JSON.stringify([...cal,...otros].sort((a,b)=>(a.fecha+a.hora).localeCompare(b.fecha+b.hora)||a.id.localeCompare(b.id)),null,1)+'\n');
  await b.close();})();

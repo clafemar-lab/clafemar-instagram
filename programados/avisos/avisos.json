@@ -35,6 +35,7 @@
  },
  {
   "id": "aviso-ano-nuevo-historia",
+  "arte_propio": "programados/temporada/generar.js",
   "formato": "historia",
   "fecha": "2026-12-31",
   "hora": "12:00",
