@@ -26,7 +26,7 @@ def main():
     perfil = get(base, {"fields": "username,name,biography,website,media_count,followers_count,follows_count",
                         "access_token": token})
     medios, url = [], f"{base}/media"
-    params = {"fields": "id,caption,timestamp,media_type,media_product_type,permalink,thumbnail_url,media_url",
+    params = {"fields": "id,caption,timestamp,media_type,media_product_type,permalink,thumbnail_url,media_url,like_count,comments_count",
               "limit": 100, "access_token": token}
     while url:
         page = get(url, params)
@@ -61,7 +61,7 @@ def main():
     print(f"\nPUBLICACIONES VISIBLES: {len(medios)} (de la más reciente a la más antigua)")
     for i, m in enumerate(medios, 1):
         cap = (m.get("caption") or "").replace("\n", " ")[:140]
-        print(f"{i:3}. {m['timestamp'][:10]} {m.get('media_product_type','')}/{m.get('media_type','')} {m.get('permalink','')}\n     {cap}")
+        print(f"{i:3}. {m['timestamp'][:10]} {m.get('media_product_type','')}/{m.get('media_type','')} {m.get('permalink','')} me_gusta={m.get('like_count','?')} comentarios={m.get('comments_count','?')}\n     {cap}")
     if os.environ.get("HOJA") == "1":
         hoja(medios)
     with open("perfil_instagram.json", "w", encoding="utf-8") as f:
