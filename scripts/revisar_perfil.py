@@ -60,10 +60,10 @@ def main():
         print(f"  {k}: {perfil.get(k)}")
     print(f"\nPUBLICACIONES VISIBLES: {len(medios)} (de la más reciente a la más antigua)")
     for i, m in enumerate(medios, 1):
-        cap = (m.get("caption") or "").replace("\n", " ")[:140]
+        cap = (m.get("caption") or "").replace("\n", " ")[:900 if os.environ.get("DETALLE") == "1" else 140]
         print(f"{i:3}. {m['timestamp'][:10]} {m.get('media_product_type','')}/{m.get('media_type','')} {m.get('permalink','')} me_gusta={m.get('like_count','?')} comentarios={m.get('comments_count','?')}\n     {cap}")
     if os.environ.get("HOJA") == "1":
-        hoja(medios)
+        hoja(medios, lado=300 if os.environ.get("DETALLE") == "1" else 150)
     with open("perfil_instagram.json", "w", encoding="utf-8") as f:
         json.dump({"perfil": perfil, "publicaciones": medios}, f, ensure_ascii=False, indent=1)
 

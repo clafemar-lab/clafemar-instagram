@@ -7,6 +7,10 @@ on:
         description: "Incluir hoja de miniaturas en el registro"
         type: boolean
         default: false
+      detalle:
+        description: "Textos completos y miniaturas grandes"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -22,6 +26,7 @@ jobs:
       - name: Revisar perfil
         env:
           HOJA: ${{ inputs.hoja && '1' || '0' }}
+          DETALLE: ${{ inputs.detalle && '1' || '0' }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/revisar_perfil.py
